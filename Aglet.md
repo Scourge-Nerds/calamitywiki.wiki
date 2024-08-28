@@ -12,6 +12,6 @@ The Aglet is an accessory that increases the player's movement speed by 5%. It c
 | Ingredient(s) | Amount |
 | ![Copper Ingot item sprite](https://imgur.com/ldDdhxb.png) [Copper Ingot](https://minecraft.wiki/w/Copper_Ingot) | 5 |
 | Result | Amount |
-| ![](https://imgur.com/B6eGrO3.png "Aglet item sprite") Aglet | 1 |
+| ![](https://imgur.com/B6eGrO3.png "Aglet item sprite") **Aglet** | 1 |
 
 ### Used In
