@@ -11,12 +11,12 @@ The Aglet is an accessory that increases the player's movement speed by 5%. It c
 
 | Result | Ingredients | Crafting Station |
 | :-: | :-: | :-: |
-| [![](https://i.imgur.com/RMEAc8W.png "Aglet item sprite")](https://i.imgur.com/WJf5cIh.png) **Aglet** | [![](https://i.imgur.com/P8cfmAi.png "Copper Ingot item sprite")](https://minecraft.wiki/w/File:Copper_Ingot_JE2_BE1.png) [Copper Ingot](https://minecraft.wiki/w/Copper_Ingot) x5 | [![](https://i.imgur.com/9yVAQAB.png "Workbench block sprite")](https://i.imgur.com/4nRT1yX.png) [Workbench](https://github.com/Scourge-Nerds/mc_calamity/wiki/Blocks#crafting-stations) |
+| [![](https://i.imgur.com/RMEAc8W.png "Aglet item sprite")](https://i.imgur.com/WJf5cIh.png) **Aglet** | [![](https://i.imgur.com/dofjoEA.png "Copper Ingot item sprite")](https://minecraft.wiki/w/File:Copper_Ingot_JE2_BE1.png) [Copper Ingot](https://minecraft.wiki/w/Copper_Ingot) x5 | [![](https://i.imgur.com/9yVAQAB.png "Workbench block sprite")](https://i.imgur.com/4nRT1yX.png) [Workbench](https://github.com/Scourge-Nerds/mc_calamity/wiki/Blocks#crafting-stations) |
 
 ### Used In
 | Result | Ingredients | Crafting Station |
 | :-: | :-: | :-: |
-| ![Lightning Boots item sprite](https://imgur.com/cLZOCK0.png) Lightning Boots | ![Spectre Boots item sprite](https://imgur.com/W0mlaRn.png) [Spectre Boots](https://github.com/Scourge-Nerds/calamitywiki/wiki/Spectre-Boots)<br>![](https://imgur.com/B6eGrO3.png "Aglet item sprite") **Aglet**<br>![Anklet of the Wind item sprite](https://imgur.com/bZm2v7o.png) Anklet of the Wind | ![Tinkerer's Workshop item sprite](https://imgur.com/ttXluHT.png) [Tinkerer's Workshop](https://github.com/Scourge-Nerds/calamitywiki/wiki/Tinkerer%27s-Workshop) |
+| ![Lightning Boots item sprite](https://imgur.com/cLZOCK0.png) Lightning Boots | ![Spectre Boots item sprite](https://imgur.com/W0mlaRn.png) [Spectre Boots](https://github.com/Scourge-Nerds/calamitywiki/wiki/Spectre-Boots)<br>![](https://imgur.com/B6eGrO3.png "Aglet item sprite") **Aglet**<br>![Anklet of the Wind item sprite](https://imgur.com/bZm2v7o.png) Anklet of the Wind | ![Tinkerer's Workshop item sprite](https://imgur.com/ttXluHT.png)<br>[Tinkerer's Workshop](https://github.com/Scourge-Nerds/calamitywiki/wiki/Tinkerer%27s-Workshop)</br> |
 # Notes
 - This item is craftable because Calamity added a feature that allows these things and other vanilla items to be craftable
 # Tips
