@@ -15,3 +15,6 @@ The Aglet is an accessory that increases the player's movement speed by 5%. It c
 | ![](https://imgur.com/B6eGrO3.png "Aglet item sprite") **Aglet** | 1 |
 
 ### Used In
+| Result | Ingredients | Crafting station |
+| :-: | :-: | :-: |
+| ![Lightning Boots item sprite](https://imgur.com/cLZOCK0.png) Lightning Boots |  |  |
