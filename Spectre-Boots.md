@@ -20,10 +20,12 @@ The effects of Spectre and [Rocket Boots](https://github.com/Scourge-Nerds/calam
 | Result | Amount |
 | ![Spectre Boots item sprite](https://imgur.com/W0mlaRn.png) **Spectre Boots** | 1 |
 
+
 ### Used In
 | Result | Ingredients | Crafting station |
 | :-: | :-: | :-: |
 | ![Lightning Boots item sprite](https://imgur.com/cLZOCK0.png) Lightning Boots | ![Spectre Boots item sprite](https://imgur.com/W0mlaRn.png) **Spectre Boots**<br>![](https://imgur.com/B6eGrO3.png "Aglet item sprite") [Aglet](https://github.com/Scourge-Nerds/calamitywiki/wiki/Aglet)<br>![Anklet of the Wind item sprite](https://imgur.com/bZm2v7o.png) Anklet of the Wind | ![Tinkerer's Workshop item sprite](https://imgur.com/ttXluHT.png) [Tinkerer's Workshop](https://github.com/Scourge-Nerds/calamitywiki/wiki/Tinkerer%27s-Workshop) |
+| ![Fairy Boots item sprite](https://imgur.com/Tdg67uJ.png) Fairy Boots | ![Spectre Boots item sprite](https://imgur.com/W0mlaRn.png) **Spectre Boots**<br>![](https://imgur.com/yzXU6NV.png "Flower Boots item sprite") [Flower Boots](https://github.com/Scourge-Nerds/calamitywiki/wiki/Flower-Boots) | ![Tinkerer's Workshop item sprite](https://imgur.com/ttXluHT.png) [Tinkerer's Workshop](https://github.com/Scourge-Nerds/calamitywiki/wiki/Tinkerer%27s-Workshop) |
 # Notes
 - This item doubles the player's base speed.
 - Despite the Dunerider Boots being a crafting material, Spectre Boots do not allow the player to run faster while traveling over sand.
