@@ -18,3 +18,14 @@ The Aglet is an accessory that increases the player's movement speed by 5%. It c
 | Result | Ingredients | Crafting station |
 | :-: | :-: | :-: |
 | ![Lightning Boots item sprite](https://imgur.com/cLZOCK0.png) Lightning Boots | ![Spectre Boots item sprite](https://imgur.com/W0mlaRn.png) Spectre Boots<br>![](https://imgur.com/B6eGrO3.png "Aglet item sprite") **Aglet**<br>![Anklet of the Wind item sprite](https://imgur.com/bZm2v7o.png) Anklet of the Wind | ![Tinkerer's Workshop item sprite](https://imgur.com/ttXluHT.png) Tinkerer's Workshop |
+# Notes
+- This item is craftable because Calamity added a feature that allows these things and other vanilla items to be craftable
+# Tips
+- It's better to instantly use this item to make Lightning Boots because it can only be applied to the Feet inventory slot and the slot is better used for Hermes Boots and its variants. 
+# Trivia
+- An [aglet](https://en.wikipedia.org/wiki/en:aglet) is the cap on the end of a shoelace, hence the speed bonus.
+# See Also
+- [Movement Accessories](https://github.com/Scourge-Nerds/mc_calamity/wiki/Items#accessories)
+- [Movement Information](https://minecraft.wiki/w/Walking) 
+# History
+[0.1.0](https://modrinth.com/datapack/calamity-mc/version/0.1.0): Introduced.
