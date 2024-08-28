@@ -1,12 +1,16 @@
-Spectre Boots are an [accessory](https://github.com/Scourge-Nerds/mc_calamity/wiki/Items#accessories) crafted from [Rocket Boots](https://github.com/Scourge-Nerds/calamitywiki/wiki/Rocket-Boots) and either [Hermes Boots](https://github.com/Scourge-Nerds/calamitywiki/wiki/Hermes-Boots) or [Dunerider Boots](https://github.com/Scourge-Nerds/calamitywiki/wiki/Dunerider-Boots), and combine their functionality. During flight, they emit a white/blue cloud trail, but unlike the Rocket Boots, they do not produce any light. Their flight time is about 1.6 seconds, identical to Rocket Boots.
-
-The effects of Spectre and [Rocket Boots](https://github.com/Scourge-Nerds/calamitywiki/wiki/Rocket%20Boots) do not stack, though they do stack with Wings to increase flight time.
 | Spectre Boots |
 | :-: |
 | ![Spectre Boots item sprite](https://imgur.com/W0mlaRn.png) |
 | Statistics |
-| **Type:** [Boots](https://minecraft.wiki/w/Boots) [Accessory](https://github.com/Scourge-Nerds/mc_calamity/wiki/Items#accessories)<br>Crafting Material <br></br><br>**Tooltip:** *Allows flight<br>The wearer can run super fast* <br></br><br> **Rarity:** Light Red <br></br><br> **Stackable:** No|
+| **Type:** [Boots](https://minecraft.wiki/w/Boots) [Accessory](https://github.com/Scourge-Nerds/mc_calamity/wiki/Items#accessories)<br>Crafting Material <br></br><br>**Tooltip:** *Allows flight<br>The wearer can run super fast* <br></br><br> **Rarity:** Light Red <br></br><br> **Stackable:** No |
+
+Spectre Boots are an [accessory](https://github.com/Scourge-Nerds/mc_calamity/wiki/Items#accessories) crafted from [Rocket Boots](https://github.com/Scourge-Nerds/calamitywiki/wiki/Rocket-Boots) and either [Hermes Boots](https://github.com/Scourge-Nerds/calamitywiki/wiki/Hermes-Boots) or [Dunerider Boots](https://github.com/Scourge-Nerds/calamitywiki/wiki/Dunerider-Boots), and combine their functionality. During flight, they emit a white/blue cloud trail, but unlike the Rocket Boots, they do not produce any light. Their flight time is about 1.6 seconds, identical to Rocket Boots.
+
+The effects of Spectre and [Rocket Boots](https://github.com/Scourge-Nerds/calamitywiki/wiki/Rocket%20Boots) do not stack, though they do stack with Wings to increase flight time.
+
+<br></br>
 # Crafting
+
 ### Recipe
 | Crafting Station||
 | :-: | :-: |
@@ -20,19 +24,27 @@ The effects of Spectre and [Rocket Boots](https://github.com/Scourge-Nerds/calam
 | Result | Amount |
 | ![Spectre Boots item sprite](https://imgur.com/W0mlaRn.png) **Spectre Boots** | 1 |
 
-
 ### Used In
 | Result | Ingredients | Crafting station |
 | :-: | :-: | :-: |
 | ![Lightning Boots item sprite](https://imgur.com/cLZOCK0.png) Lightning Boots | ![Spectre Boots item sprite](https://imgur.com/W0mlaRn.png) **Spectre Boots**<br>![](https://imgur.com/B6eGrO3.png "Aglet item sprite") [Aglet](https://github.com/Scourge-Nerds/calamitywiki/wiki/Aglet)<br>![Anklet of the Wind item sprite](https://imgur.com/bZm2v7o.png) Anklet of the Wind | ![Tinkerer's Workshop item sprite](https://imgur.com/ttXluHT.png) [Tinkerer's Workshop](https://github.com/Scourge-Nerds/calamitywiki/wiki/Tinkerer%27s-Workshop) |
 | ![Fairy Boots item sprite](https://imgur.com/Tdg67uJ.png) Fairy Boots | ![Spectre Boots item sprite](https://imgur.com/W0mlaRn.png) **Spectre Boots**<br>![](https://imgur.com/yzXU6NV.png "Flower Boots item sprite") [Flower Boots](https://github.com/Scourge-Nerds/calamitywiki/wiki/Flower-Boots) | ![Tinkerer's Workshop item sprite](https://imgur.com/ttXluHT.png) [Tinkerer's Workshop](https://github.com/Scourge-Nerds/calamitywiki/wiki/Tinkerer%27s-Workshop) |
+
+<br></br>
 # Notes
 - This item doubles the player's base speed.
 - Despite the Dunerider Boots being a crafting material, Spectre Boots do not allow the player to run faster while traveling over sand.
 - Unlike Rocket Boots, the particles of the Spectre Boots will not turn purple when wearing a full set of Shadow armor.
 - Regardless of which boots are used to craft them, Spectre Boots will always use the Hermes Boots' dust particles for its running animation.
+
+<br></br>
 # Trivia
 - Despite having "Spectre" in its name, the Spectre Boots are not made from either Ectoplasm or Spectre Bars.
 - Although its rarity is Light Red, it can be easily obtained Pre-Hardmode.
+<br></br>
 # History
 [0.1.0](https://modrinth.com/datapack/calamity-mc/version/0.1.0): Introduced.
+
+<br></br>
+<br></br>
+<br></br>
