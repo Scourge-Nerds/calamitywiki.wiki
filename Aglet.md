@@ -3,4 +3,4 @@ The Aglet is an accessory that increases the player's movement speed by 5%. It c
 | :-: |
 | [![](https://imgur.com/B6eGrO3.png "Aglet item sprite")](https://imgur.com/B6eGrO3.png) |
 | Statistics |
-| **Type:** Accessory Crafting Material <br></br><br>**Tooltip:** *5% increased movement speed* <br></br><br> **Rarity:** Blue <br></br><br> **Stackable:** No|
+| **Type:** [Accessory](https://github.com/Scourge-Nerds/mc_calamity/wiki/Items#accessories) Crafting Material <br></br><br>**Tooltip:** *5% increased movement speed* <br></br><br> **Rarity:** Blue <br></br><br> **Stackable:** No|
