@@ -8,7 +8,7 @@ The Aglet is an accessory that increases the player's movement speed by 5%. It c
 ### Recipe
 | Crafting Station||
 | :-: | :-: |
-| ![Tinkerer's Workshop item sprite](https://imgur.com/ttXluHT.png) Tinkerer's Workshop |
+| ![Workbench item sprite](https://imgur.com/9n4UP0q.png) Workbench |
 | Ingredient(s) | Amount |
 | ![Copper Ingot item sprite](https://imgur.com/ldDdhxb.png) [Copper Ingot](https://minecraft.wiki/w/Copper_Ingot) | 5 |
 | Result | Amount |
@@ -17,4 +17,4 @@ The Aglet is an accessory that increases the player's movement speed by 5%. It c
 ### Used In
 | Result | Ingredients | Crafting station |
 | :-: | :-: | :-: |
-| ![Lightning Boots item sprite](https://imgur.com/cLZOCK0.png) Lightning Boots | ![Spectre Boots item sprite](https://imgur.com/W0mlaRn.png) Spectre Boots<br>![](https://imgur.com/B6eGrO3.png "Aglet item sprite") **Aglet**<br>![Anklet of the Wind item sprite](https://imgur.com/bZm2v7o.png) Anklet of the Wind | ![Workbench item sprite](https://imgur.com/9n4UP0q.png) Workbench |
+| ![Lightning Boots item sprite](https://imgur.com/cLZOCK0.png) Lightning Boots | ![Spectre Boots item sprite](https://imgur.com/W0mlaRn.png) Spectre Boots<br>![](https://imgur.com/B6eGrO3.png "Aglet item sprite") **Aglet**<br>![Anklet of the Wind item sprite](https://imgur.com/bZm2v7o.png) Anklet of the Wind | ![Tinkerer's Workshop item sprite](https://imgur.com/ttXluHT.png) Tinkerer's Workshop |
