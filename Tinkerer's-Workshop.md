@@ -8,7 +8,7 @@ The Tinkerer's Workshop is a [crafting station](https://github.com/Scourge-Nerds
 ### Used To Craft
 | Result | Ingredients |
 | :-: | :-: |
-| ![Lightning Boots item sprite](https://imgur.com/cLZOCK0.png) Lightning Boots | ![Spectre Boots item sprite](https://imgur.com/W0mlaRn.png) Spectre Boots<br>![](https://imgur.com/B6eGrO3.png "Aglet item sprite") **Aglet**<br>![Anklet of the Wind item sprite](https://imgur.com/bZm2v7o.png) Anklet of the Wind | 
+| ![Lightning Boots item sprite](https://imgur.com/cLZOCK0.png) Lightning Boots | ![Spectre Boots item sprite](https://imgur.com/W0mlaRn.png) Spectre Boots<br>![](https://imgur.com/B6eGrO3.png "Aglet item sprite") [Aglet](https://github.com/Scourge-Nerds/calamitywiki/wiki/Aglet)<br>![Anklet of the Wind item sprite](https://imgur.com/bZm2v7o.png) Anklet of the Wind | 
 # Notes
 - This crafting station provides the most complex crafting chains in the game: The Cell Phone requires uniting four groups of three [Informational Accessories](https://github.com/Scourge-Nerds/mc_calamity/wiki/Items#accessories) into four intermediate items, then merging those into a PDA which provides "all the information", and finally combining that with a Magic or Ice Mirror to integrate the recall functionality. Similarly, the Ankh Shield combines eleven different protective items (mostly from Hardmode) into a single accessory that protects from most common debuffs. There are several other chains with two or three levels of combination, e.g. the Spectre Boots noted above can be further upgraded to Lightning Boots, Frostspark Boots, and then Terraspark Boots.
 # Tips
