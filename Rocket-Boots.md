@@ -1,6 +1,6 @@
-Spectre Boots are an [accessory](https://github.com/Scourge-Nerds/mc_calamity/wiki/Items#accessories) crafted from [Rocket Boots](https://github.com/Scourge-Nerds/calamitywiki/wiki/Rocket-Boots) and either [Hermes Boots](https://github.com/Scourge-Nerds/calamitywiki/wiki/Hermes-Boots) or [Dunerider Boots](https://github.com/Scourge-Nerds/calamitywiki/wiki/Dunerider-Boots), and combine their functionality. During flight, they emit a white/blue cloud trail, but unlike the Rocket Boots, they do not produce any light. Their flight time is about 1.6 seconds, identical to Rocket Boots.
+Rocket Boots are an [accessory](ttps://github.com/Scourge-Nerds/mc_calamity/wiki/Items#accessories) that allows a player to fly for a period of around 1.6 seconds (100 game frames). They require a jump from midair to activate (a double-jump, or a jump while falling). During flight, they emit a jet animation that produces a good deal of light. Rocket Boots are purchased from the [Goblin Tinkerer](https://terraria.wiki.gg/wiki/Goblin_Tinkerer) for 5.
 
-The effects of Spectre and [Rocket Boots](https://github.com/Scourge-Nerds/calamitywiki/wiki/Rocket%20Boots) do not stack, though they do stack with Wings to increase flight time.
+Flight time is reset immediately when the player lands on any solid object, or latches onto a surface with a Hook (even if the grapple is released early).
 | Spectre Boots |
 | :-: |
 | ![Spectre Boots item sprite](https://imgur.com/W0mlaRn.png) |
