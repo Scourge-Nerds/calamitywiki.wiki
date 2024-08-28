@@ -1,10 +1,10 @@
-Work Benches are a type of [furniture](https://github.com/Scourge-Nerds/mc_calamity/wiki/Furniture) and [crafting station](https://github.com/Scourge-Nerds/mc_calamity/wiki/Furniture#crafting-stations) required to craft many essential early-game items. The Work Bench is the first crafting station the player can make in the game, and one of the first items overall.
-
 | Workbench |
 | :-: |
 | [![](https://imgur.com/jLtKubU.png "Workbench block sprite")](https://i.imgur.com/4nRT1yX.png)<br>[![](https://i.imgur.com/mnkqJJE.png "Workbench item sprite")](https://i.imgur.com/vlZ0rcD.png) |
 | Statistics |
-| **Type:** [Furniture](https://github.com/Scourge-Nerds/mc_calamity/wiki/Furniture) [Crafting Station](https://github.com/Scourge-Nerds/mc_calamity/wiki/Furniture#crafting-stations)<br></br><br>**Tooltip:** *Used for basic crafting*<br></br><br> **Rarity:** White<br></br><br> **Stackable:** 64|
+| **Type:** [Furniture](https://github.com/Scourge-Nerds/mc_calamity/wiki/Furniture) [Crafting Station](https://github.com/Scourge-Nerds/mc_calamity/wiki/Furniture#crafting-stations)<br></br><br>**Tooltip:** *Used for basic crafting*<br></br><br> **Rarity:** White<br></br><br> **Stackable:** 64 |
+
+Work Benches are a type of [furniture](https://github.com/Scourge-Nerds/mc_calamity/wiki/Furniture) and [crafting station](https://github.com/Scourge-Nerds/mc_calamity/wiki/Furniture#crafting-stations) required to craft many essential early-game items. The Work Bench is the first crafting station the player can make in the game, and one of the first items overall.
 
 <br></br>
 # Crafting
