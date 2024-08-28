@@ -8,7 +8,7 @@ The Aglet is an accessory that increases the player's movement speed by 5%. It c
 ### Recipe
 | Crafting Station||
 | :-: | :-: |
-| ![Workbench item sprite](https://imgur.com/9n4UP0q.png) Workbench |
+| ![Tinkerer's Workshop item sprite](https://imgur.com/ttXluHT.png) Tinkerer's Workshop |
 | Ingredient(s) | Amount |
 | ![Copper Ingot item sprite](https://imgur.com/ldDdhxb.png) [Copper Ingot](https://minecraft.wiki/w/Copper_Ingot) | 5 |
 | Result | Amount |
