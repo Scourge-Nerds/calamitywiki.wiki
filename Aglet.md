@@ -12,7 +12,7 @@ The Aglet is an accessory that increases the player's movement speed by 5%. It c
 ### Recipe
 
 | Result | Ingredients | Crafting Station |
-| :-: | :-: | :-: |
+| :-: | :- | :-: |
 | [![](https://i.imgur.com/RMEAc8W.png "Aglet item sprite")](https://i.imgur.com/WJf5cIh.png) **Aglet** | [![](https://i.imgur.com/3Sx9qkj.png "Copper Ingot item sprite")](https://minecraft.wiki/w/File:Copper_Ingot_JE2_BE1.png) [Copper Ingot](https://minecraft.wiki/w/Copper_Ingot) x5 | [![](https://i.imgur.com/5IioLmO.png "Crafting Anvil block sprite")](https://i.imgur.com/29OIatH.png)<br>[Crafting Anvil](https://github.com/Scourge-Nerds/mc_calamity/wiki/Blocks#crafting-stations)</br> |
 
 ### Used In
