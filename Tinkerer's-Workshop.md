@@ -11,7 +11,7 @@ The Tinkerer's Workshop is a [crafting station](https://github.com/Scourge-Nerds
 
 ### Used To Craft
 | Result | Ingredients |
-| :-: | :- |
+| :- | :- |
 | [![](https://i.imgur.com/s2Muqu0.png "Lightning Boots item sprite")](https://i.imgur.com/l2XXsQA.png) Lightning Boots | [![](https://i.imgur.com/3i64JQi.png "Spectre Boots item sprite")](https://i.imgur.com/NfD91wY.png) [Spectre Boots](https://github.com/Scourge-Nerds/calamitywiki/wiki/Spectre-Boots)<br>[![](https://i.imgur.com/RMEAc8W.png "Aglet item sprite")](https://i.imgur.com/WJf5cIh.png) [Aglet](https://github.com/Scourge-Nerds/calamitywiki/wiki/Aglet)<br>[![](https://i.imgur.com/z3AhNIn.png "Anklet of the Wind item sprite")](https://i.imgur.com/yKht3ke.png) Anklet of the Wind</br> |
 
 <br></br> 
