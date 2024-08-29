@@ -1,6 +1,6 @@
 | Tinkerer's Workshop |
 | :-: |
-| [![](https://i.imgur.com/eZ2dQfs.png "Tinkerer's Workshop block sprite")](https://i.imgur.com/VCM2RuQ.png)<br>![Tinkerer's Workshop item sprite](https://i.imgur.com/VCM2RuQ.png) |
+| [![](https://i.imgur.com/eZ2dQfs.png "Tinkerer's Workshop block sprite")](https://i.imgur.com/VCM2RuQ.png)<br>[![Tinkerer's Workshop item sprite](https://i.imgur.com/GBHGBRD.png)](https://i.imgur.com/0m3665m.png) |
 | Statistics |
 | **Type:** [Crafting Station](https://github.com/Scourge-Nerds/mc_calamity/wiki/Blocks#crafting-stations), [Furniture](https://github.com/Scourge-Nerds/mc_calamity/wiki/Blocks)<br></br><br>**Tooltip:** *Allows the combining of some accessories*<br></br><br> **Rarity:** White<br></br><br> **Stackable:** 64 |
 
