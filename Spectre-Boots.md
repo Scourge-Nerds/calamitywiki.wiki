@@ -2,7 +2,7 @@
 | :-: |
 | [![](https://i.imgur.com/156UFTd.png "Spectre Boots item sprite")](https://i.imgur.com/NfD91wY.png) |
 | Statistics |
-| **Type:** [Boots](https://minecraft.wiki/w/Boots) [Accessory](https://github.com/Scourge-Nerds/mc_calamity/wiki/Items#accessories)<br>Crafting Material <br></br><br>**Tooltip:** *Allows flight<br>The wearer can run super fast* <br></br><br> **Rarity:** Light Red <br></br><br> **Stackable:** No |
+| **Type:** [Accessory](https://github.com/Scourge-Nerds/mc_calamity/wiki/Items#accessories), Crafting Material <br></br><br>**Tooltip:** *Allows flight<br>The wearer can run super fast* <br></br><br> **Rarity:** Light Red <br></br><br> **Stackable:** No |
 
 Spectre Boots are an [accessory](https://github.com/Scourge-Nerds/mc_calamity/wiki/Items#accessories) crafted from [Rocket Boots](https://github.com/Scourge-Nerds/calamitywiki/wiki/Rocket-Boots) and either [Hermes Boots](https://github.com/Scourge-Nerds/calamitywiki/wiki/Hermes-Boots) or [Dunerider Boots](https://github.com/Scourge-Nerds/calamitywiki/wiki/Dunerider-Boots), and combine their functionality. During flight, they emit a white/blue cloud trail, but unlike the Rocket Boots, they do not produce any light. Their flight time is about 1.6 seconds, identical to Rocket Boots.
 
