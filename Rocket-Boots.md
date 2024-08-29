@@ -23,7 +23,7 @@ Flight time is reset immediately when the player lands on any solid object, or l
 | ![Hermes Boots item sprite](https://imgur.com/Uhp98Cl.png) Hermes Boots | 1 |
 | ![Rocket Boots item sprite](https://imgur.com/cCpaoix.png) Rocket Boots | 1 |
 | Result | Amount |
-| [![Spectre Boots item sprite](https://imgur.com/W0mlaRn.png)](https://i.imgur.com/NfD91wY.png)[Spectre Boots](https://github.com/Scourge-Nerds/calamitywiki/wiki/Spectre-Boots) | 1 |
+| [![Spectre Boots item sprite](https://imgur.com/W0mlaRn.png)](https://i.imgur.com/NfD91wY.png) [Spectre Boots](https://github.com/Scourge-Nerds/calamitywiki/wiki/Spectre-Boots) | 1 |
 
 ### Used In
 | Result | Ingredients | Crafting Station |
