@@ -11,16 +11,9 @@ Work Benches are a type of [furniture](https://github.com/Scourge-Nerds/mc_calam
 
 ### Recipe
 
-| Crafting Station||
-| :-: | :-: |
-| On Hand |
-| Ingredient(s) | Amount |
-| ![Stripped Oak Log item sprite](https://imgur.com/8pAyFRK.png) [Stripped Oak Log](https://minecraft.wiki/w/Stripped_Log) | 1 |
-| ![Crafting Table item sprite](https://imgur.com/qcddjhw.png) [Crafting Table](https://minecraft.wiki/w/Crafting_Table) | 1 |
-| Result | Amount |
-| ![](https://imgur.com/9n4UP0q.png "Workbench item sprite") **Workbench** | 1 |
-# Achievements
-[![](https://imgur.com/jLtKubU.png "Workbench block sprite")](https://i.imgur.com/4nRT1yX.png) **Benchmarking** - "Craft a workbench by throwing a stripped oak log onto a crafting table."
+| Result | Ingredients | Crafting Station |
+| :-: | :-: | :-: |
+| [![](https://i.imgur.com/oHZ862a.png "Workbench block sprite")](https://i.imgur.com/4nRT1yX.png) | [![](https://i.imgur.com/O9U35iA.png "Stripped Logs block sprite")](https://minecraft.wiki/w/File:Stripped_Oak_Log_(UD)_JE2_BE2.png)[Stripped Log](https://minecraft.wiki/w/Stripped_Log) <br>[![](https://i.imgur.com/VZTSThV.png "Crafting Table block sprite")](https://minecraft.wiki/w/File:Crafting_Table_JE4_BE3.png)[Crafting Table](https://minecraft.wiki/w/Crafting_Table)</br> | On Hand |
 
 <br></br>
 # History
