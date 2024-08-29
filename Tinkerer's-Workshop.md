@@ -2,7 +2,7 @@
 | :-: |
 | ![](https://i.imgur.com/eZ2dQfs.png "Tinkerer's Workshop block sprite")<br>![Tinkerer's Workshop item sprite](https://imgur.com/ttXluHT.png) |
 | Statistics |
-| **Type:** [Furniture](https://github.com/Scourge-Nerds/mc_calamity/wiki/Furniture) [Crafting Station](https://github.com/Scourge-Nerds/mc_calamity/wiki/Furniture#crafting-stations)<br></br><br>**Tooltip:** *Allows the combining of some accessories*<br></br><br> **Rarity:** White<br></br><br> **Stackable:** 64 |
+| **Type:** [Furniture](https://github.com/Scourge-Nerds/mc_calamity/wiki/Blocks), [Crafting Station](https://github.com/Scourge-Nerds/mc_calamity/wiki/Furniture#crafting-stations)<br></br><br>**Tooltip:** *Allows the combining of some accessories*<br></br><br> **Rarity:** White<br></br><br> **Stackable:** 64 |
 
 The Tinkerer's Workshop is a [crafting station](https://github.com/Scourge-Nerds/mc_calamity/wiki/Furniture#crafting-stations) that is used primarily to combine multiple [accessories](https://github.com/Scourge-Nerds/mc_calamity/wiki/Items#accessories) into single items that usually provide the abilities of all. For instance, it can combine the Rocket Boots and Hermes Boots into a single item (the [Spectre Boots](https://github.com/Scourge-Nerds/calamitywiki/wiki/Spectre-Boots)) that provides the same rocket-jumping and accelerated movement as the individual items did, without occupying two accessory slots. The Tinkerer's Workshop is purchased from the Tinkerer for 1 Smithing Table.
 
