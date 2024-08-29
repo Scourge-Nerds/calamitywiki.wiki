@@ -18,7 +18,7 @@ The Aglet is an accessory that increases the player's movement speed by 5%. It c
 ### Used In
 | Result | Ingredients | Crafting Station |
 | :-: | :-: | :-: |
-| [![](https://imgur.com/cLZOCK0.png "Lightning Boots item sprite")](https://i.imgur.com/l2XXsQA.png) Lightning Boots | [![Spectre Boots item sprite](https://imgur.com/W0mlaRn.png)](https://i.imgur.com/NfD91wY.png)[Spectre Boots](https://github.com/Scourge-Nerds/calamitywiki/wiki/Spectre-Boots)<br>![](https://imgur.com/B6eGrO3.png "Aglet item sprite") [Aglet](https://github.com/Scourge-Nerds/calamitywiki/wiki/Aglet)<br>![Anklet of the Wind item sprite](https://imgur.com/bZm2v7o.png) Anklet of the Wind | [![](https://i.imgur.com/eZ2dQfs.png "Tinkerer's Workshop block sprite")](https://i.imgur.com/VCM2RuQ.png)<br>[Tinkerer's Workshop](https://github.com/Scourge-Nerds/mc_calamity/wiki/Blocks#crafting-stations)</br> |
+| [![](https://imgur.com/cLZOCK0.png "Lightning Boots item sprite")](https://i.imgur.com/l2XXsQA.png) Lightning Boots | [![](https://imgur.com/W0mlaRn.png "Spectre Boots item sprite")](https://i.imgur.com/NfD91wY.png) [Spectre Boots](https://github.com/Scourge-Nerds/calamitywiki/wiki/Spectre-Boots)<br>![](https://imgur.com/B6eGrO3.png "Aglet item sprite") [Aglet](https://github.com/Scourge-Nerds/calamitywiki/wiki/Aglet)<br>![Anklet of the Wind item sprite](https://imgur.com/bZm2v7o.png) Anklet of the Wind | [![](https://i.imgur.com/eZ2dQfs.png "Tinkerer's Workshop block sprite")](https://i.imgur.com/VCM2RuQ.png)<br>[Tinkerer's Workshop](https://github.com/Scourge-Nerds/mc_calamity/wiki/Blocks#crafting-stations)</br> |
 
 <br></br>
 # Notes
