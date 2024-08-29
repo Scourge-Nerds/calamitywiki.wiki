@@ -1,6 +1,6 @@
 | Spectre Boots |
 | :-: |
-| [![](https://imgur.com/W0mlaRn.png "Spectre Boots item sprite")](https://i.imgur.com/156UFTd.png) |
+| [![](https://i.imgur.com/156UFTd.png "Spectre Boots item sprite")](https://i.imgur.com/NfD91wY.png) |
 | Statistics |
 | **Type:** [Boots](https://minecraft.wiki/w/Boots) [Accessory](https://github.com/Scourge-Nerds/mc_calamity/wiki/Items#accessories)<br>Crafting Material <br></br><br>**Tooltip:** *Allows flight<br>The wearer can run super fast* <br></br><br> **Rarity:** Light Red <br></br><br> **Stackable:** No |
 
