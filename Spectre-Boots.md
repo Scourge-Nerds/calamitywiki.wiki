@@ -22,13 +22,13 @@ The effects of Spectre and [Rocket Boots](https://github.com/Scourge-Nerds/calam
 | ![Hermes Boots item sprite](https://imgur.com/Uhp98Cl.png) Hermes Boots | 1 |
 | ![Rocket Boots item sprite](https://imgur.com/cCpaoix.png) Rocket Boots | 1 |
 | Result | Amount |
-| [![Spectre Boots item sprite](https://imgur.com/W0mlaRn.png)](https://i.imgur.com/NfD91wY.png)**Spectre Boots** | 1 |
+| [![Spectre Boots item sprite](https://imgur.com/W0mlaRn.png)](https://i.imgur.com/NfD91wY.png) **Spectre Boots** | 1 |
 
 ### Used In
 | Result | Ingredients | Crafting Station |
 | :-: | :-: | :-: |
-| [![](https://imgur.com/cLZOCK0.png "Lightning Boots item sprite")](https://i.imgur.com/l2XXsQA.png) Lightning Boots | [![Spectre Boots item sprite](https://imgur.com/W0mlaRn.png)](https://i.imgur.com/NfD91wY.png)**Spectre Boots**<br>![](https://imgur.com/B6eGrO3.png "Aglet item sprite") [Aglet](https://github.com/Scourge-Nerds/calamitywiki/wiki/Aglet)<br>![Anklet of the Wind item sprite](https://imgur.com/bZm2v7o.png) Anklet of the Wind | [![](https://i.imgur.com/eZ2dQfs.png "Tinkerer's Workshop block sprite")](https://i.imgur.com/VCM2RuQ.png)<br>[Tinkerer's Workshop](https://github.com/Scourge-Nerds/mc_calamity/wiki/Blocks#crafting-stations)</br> |
-| ![Fairy Boots item sprite](https://imgur.com/Tdg67uJ.png) Fairy Boots | [![Spectre Boots item sprite](https://imgur.com/W0mlaRn.png)](https://i.imgur.com/NfD91wY.png)**Spectre Boots**<br>![](https://imgur.com/yzXU6NV.png "Flower Boots item sprite") Flower Boots | ![Tinkerer's Workshop item sprite](https://imgur.com/ttXluHT.png) [Tinkerer's Workshop](https://github.com/Scourge-Nerds/calamitywiki/wiki/Tinkerer%27s-Workshop) |
+| [![](https://imgur.com/cLZOCK0.png "Lightning Boots item sprite")](https://i.imgur.com/l2XXsQA.png) Lightning Boots | [![Spectre Boots item sprite](https://imgur.com/W0mlaRn.png)](https://i.imgur.com/NfD91wY.png) **Spectre Boots**<br>![](https://imgur.com/B6eGrO3.png "Aglet item sprite") [Aglet](https://github.com/Scourge-Nerds/calamitywiki/wiki/Aglet)<br>![Anklet of the Wind item sprite](https://imgur.com/bZm2v7o.png) Anklet of the Wind | [![](https://i.imgur.com/eZ2dQfs.png "Tinkerer's Workshop block sprite")](https://i.imgur.com/VCM2RuQ.png)<br>[Tinkerer's Workshop](https://github.com/Scourge-Nerds/mc_calamity/wiki/Blocks#crafting-stations)</br> |
+| ![Fairy Boots item sprite](https://imgur.com/Tdg67uJ.png) Fairy Boots | [![Spectre Boots item sprite](https://imgur.com/W0mlaRn.png)](https://i.imgur.com/NfD91wY.png) **Spectre Boots**<br>![](https://imgur.com/yzXU6NV.png "Flower Boots item sprite") Flower Boots | ![Tinkerer's Workshop item sprite](https://imgur.com/ttXluHT.png) [Tinkerer's Workshop](https://github.com/Scourge-Nerds/calamitywiki/wiki/Tinkerer%27s-Workshop) |
 
 <br></br>
 # Notes
