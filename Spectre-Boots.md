@@ -12,17 +12,11 @@ The effects of Spectre and [Rocket Boots](https://github.com/Scourge-Nerds/calam
 # Crafting
 
 ### Recipe
-| Crafting Station||
-| :-: | :-: |
-| ![Tinkerer's Workshop item sprite](https://imgur.com/ttXluHT.png) [Tinkerer's Workshop](https://github.com/Scourge-Nerds/calamitywiki/wiki/Tinkerer%27s-Workshop) |
-| Ingredient(s) | Amount |
-| ![Dunerider Boots item sprite](https://imgur.com/RTQd1O8.png) Dunerider Boots | 1 |
-| ![Rocket Boots item sprite](https://imgur.com/cCpaoix.png) Rocket Boots | 1 |
-| <br> |
-| ![Hermes Boots item sprite](https://imgur.com/Uhp98Cl.png) Hermes Boots | 1 |
-| ![Rocket Boots item sprite](https://imgur.com/cCpaoix.png) Rocket Boots | 1 |
-| Result | Amount |
-| [![](https://imgur.com/W0mlaRn.png "Spectre Boots item sprite")](https://i.imgur.com/NfD91wY.png) **Spectre Boots** | 1 |
+
+| Result | Ingredients | Crafting Station |
+| :- | :- | :-: |
+| [![](https://i.imgur.com/3i64JQi.png "Spectre Boots item sprite")](https://i.imgur.com/NfD91wY.png) [Spectre Boots](https://github.com/Scourge-Nerds/calamitywiki/wiki/Spectre-Boots) | [![](https://i.imgur.com/LLQJO7E.png "Dunerider Boots item sprite")](https://i.imgur.com/h6cEkpP.png) Dunerider Boots <br>[![](https://i.imgur.com/oWlQSeK.png "Rocket Boots item sprite")](https://i.imgur.com/NEN2pkG.png) **Rocket Boots**</br> | [![](https://i.imgur.com/eZ2dQfs.png "Tinkerer's Workshop block sprite")](https://i.imgur.com/VCM2RuQ.png)<br>[Tinkerer's Workshop](https://github.com/Scourge-Nerds/mc_calamity/wiki/Blocks#crafting-stations)</br> |
+| [![](https://i.imgur.com/3i64JQi.png "Spectre Boots item sprite")](https://i.imgur.com/NfD91wY.png) [Spectre Boots](https://github.com/Scourge-Nerds/calamitywiki/wiki/Spectre-Boots) | [![](https://i.imgur.com/L54Xa7T.png "Hermes Boots item sprite")](https://i.imgur.com/5POjFgh.png)Hermes Boots <br>[![](https://i.imgur.com/oWlQSeK.png "Rocket Boots item sprite")](https://i.imgur.com/NEN2pkG.png) **Rocket Boots**</br> | [![](https://i.imgur.com/eZ2dQfs.png "Tinkerer's Workshop block sprite")](https://i.imgur.com/VCM2RuQ.png)<br>[Tinkerer's Workshop](https://github.com/Scourge-Nerds/mc_calamity/wiki/Blocks#crafting-stations)</br> |
 
 ### Used In
 | Result | Ingredients | Crafting Station |
