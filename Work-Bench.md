@@ -12,7 +12,7 @@ Work Benches are a type of [furniture](https://github.com/Scourge-Nerds/mc_calam
 ### Recipe
 
 | Result | Ingredients | Crafting Station |
-| :-: | :- | :-: |
+| :- | :- | :-: |
 | [![](https://i.imgur.com/oHZ862a.png "Work Bench block sprite")](https://i.imgur.com/4nRT1yX.png) **Work Bench** | [![](https://i.imgur.com/x6yaeHr.png "Stripped Logs block sprite")](https://minecraft.wiki/w/File:Stripped_Oak_Log_(UD)_JE2_BE2.png) [Stripped Log](https://minecraft.wiki/w/Stripped_Log) <br>[![](https://i.imgur.com/ZRNFpEs.png "Crafting Table block sprite")](https://minecraft.wiki/w/File:Crafting_Table_JE4_BE3.png) [Crafting Table](https://minecraft.wiki/w/Crafting_Table)</br> | On Hand |
 
 <br></br>
