@@ -15,7 +15,7 @@ Flight time is reset immediately when the player lands on any solid object, or l
 
 | Result | Ingredients | Crafting Station |
 | :-: | :-: | :-: |
-| [![](https://i.imgur.com/3i64JQi.png "Spectre Boots item sprite")](https://i.imgur.com/NfD91wY.png)<br>[Spectre Boots](https://github.com/Scourge-Nerds/calamitywiki/wiki/Spectre-Boots)</br> | [![](https://imgur.com/W0mlaRn.png "Spectre Boots item sprite")](https://i.imgur.com/NfD91wY.png) [Spectre Boots](https://github.com/Scourge-Nerds/calamitywiki/wiki/Spectre-Boots)<br>[![](https://i.imgur.com/HQQlOEk.png "Rocket Boots item sprite")](https://i.imgur.com/NEN2pkG.png) **Rocket Boots**</br> | [![](https://i.imgur.com/eZ2dQfs.png "Tinkerer's Workshop block sprite")](https://i.imgur.com/VCM2RuQ.png)<br>[Tinkerer's Workshop](https://github.com/Scourge-Nerds/mc_calamity/wiki/Blocks#crafting-stations)</br> |
+| [![](https://i.imgur.com/3i64JQi.png "Spectre Boots item sprite")](https://i.imgur.com/NfD91wY.png)<br>[Spectre Boots](https://github.com/Scourge-Nerds/calamitywiki/wiki/Spectre-Boots)</br> | [![](https://imgur.com/W0mlaRn.png "Spectre Boots item sprite")](https://i.imgur.com/NfD91wY.png) [Spectre Boots](https://github.com/Scourge-Nerds/calamitywiki/wiki/Spectre-Boots)<br>[![](https://i.imgur.com/oWlQSeK.png "Rocket Boots item sprite")](https://i.imgur.com/NEN2pkG.png) **Rocket Boots**</br> | [![](https://i.imgur.com/eZ2dQfs.png "Tinkerer's Workshop block sprite")](https://i.imgur.com/VCM2RuQ.png)<br>[Tinkerer's Workshop](https://github.com/Scourge-Nerds/mc_calamity/wiki/Blocks#crafting-stations)</br> |
 
 | Crafting Station | |
 | :-: | :-: |
