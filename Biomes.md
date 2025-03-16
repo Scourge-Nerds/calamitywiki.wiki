@@ -3,14 +3,14 @@
 # About
 This is the complete list of biomes (as of main datapack's version [v0.2.0](https://modrinth.com/datapack/calamity-mc/version/0.2.0) that can appear in the Calamity Biome Datapack.
 
-# About
+# List
 Currently 2 biomes have been added
 | Biome Name | Description | Screenshot |
 | :-: | :-: | :-: |
 | <br>Underground Desert</br> | The Underground Desert spawns underneath Deserts, Savannas, and Badlands and is made up of Sand, Terracotta, Dripstones, and Cacti. Antlion Swarmers and Tomb Crawlers will also spawn here. Desert Cabins and Desert shrines can also generate here. | TBA |
 | <br>Sunken Sea</br> | The Sunken Sea is an open watery cave biome that generates at very rarely deepslate level. It is best to use a Sunken Compass to find this biome. Many Corals can be found in the water and a Clay makes up alot of the dry ground. Many themed mobs also spawn here, as well as the Giant Clam miniboss. | TBA |
 
-#Triva
+# Triva
 The biomes use the namespace "calamity" instead of "mc_calamity"
 The biomes are seperate from the main datapack because you can't remove the biome datapack once its added.
 All biome excusive loot is still obtainable when the biome datapack is unavaliable
