@@ -135,7 +135,7 @@ New Biomes (with the biome pack addition)
 
 ### 0.1.0
 
-<details>
+<details open>
 <summary> [Changelog] </summary>
 
 ```
