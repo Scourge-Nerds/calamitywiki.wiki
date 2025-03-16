@@ -4,11 +4,138 @@ Here is where all updates to this datapack are transcribed in-detail
 
 <br></br>
 <br></br>
-## 0.1.X
+## 0.2.X
+
+### 0.2.0
+
+<details open>
+<summary> [Changelog] </summary>
+
+```
+Changes
+   Now in 1.21
+   You can now unsummon summons by shift clicking a summon staff
+   break particles appear on the surface when worms move 
+   Events can now occur in the world
+   Changed Throwing Brick, Urchin Stinger, Wulfrum Knife, & all glowstick varients to stack to 64
+   Changed Sapphire, Ruby, & Lonsdaleite to stack to 64
+   Changed Apple Juice, Fruit Juice, Return Potion, Recall Potion & Teleportation Potion to stack to 16
+   All weapons now list their attribute stats
+   New Stealth system along with the following attributes:
+    - Max Stealth
+    - Stealth Regen
+    - Stealth Cost
+   Changed model of desert Scourge and desert Nuisance
+   Cnidrion now drops sturdy fossils
+   Worms are now coded better
+   BETTER CRAFTING MENU!!!!!!!!!!!
+   
+Additions
+New Events
+   Slime Rain
+   Blood Moon
+   Natural Eye of Cthulhu
+   
+New Bosses
+   King Slime
+   Yharon
+   
+New Enemies
+   Colored Slimes!
+    - Comes in blue, yellow, red, pink, purple, and spikey variaties
+   Wulfrum Patrols
+    - Drones
+    - Hovercrafts
+    - Gyrators
+    - Rovers
+    - Amplifiers
+   Clam
+   Prismback
+   Ghost Bell
+   Utrophic Ray
+   Giant Clam
+   Blood Zombie
+   Drippler
+   Zombie Merman
+   Wandering Eye Fish
+   
+New Items
+   King slime drops:
+    - Slime Gun
+    - Crown Jewel
+    - Royal Gel
+    - Ninja Armor
+    - Slime Staff
+   Leftover desert stuff:
+    - Ancient Chisel
+    - Storm Surge
+    - Luxors Gift
+    - Encumbering Stone
+    - Greatbay Pickaxe
+    - Reefclaw Hamaxe
+    - Urchin Mace
+   Wulfrum Gear:
+    - Wulfrum Battery
+    - Rover Drive
+    - Wulfrum Blunderbuss
+    - Wulfrum Digging\_turtle
+    - Wulfrum Metal\_scrap
+    - Wulfrum Drill
+    - Wulfrum Screwdriver
+    - Wulfrum Prosthesis
+    - Wulfrum Controller
+    - Wulfrum Armor
+    - Wulfrum Lure
+   Sunken Sea Gear:
+    - Aquamarine Staff
+    - Prism Shard
+    - Seashine Sword
+    - Voltaic Jelly
+    - Giant Pearl
+    - Riptide
+    - Sparkling Empress
+    - Seafoam Bomb
+    - Amidias Pendant
+   Blood Moon stuff:
+    - Blood Rain Bow
+    - Vampire Frog Staff
+   More Banners!
+   Fishing Rework:
+    - MANY Fish
+    - MANY Crates
+    - MANY Baits
+    - Potions:
+    - Fishing Potion
+    - Crate Potion
+    - Sonar Potion
+   Crab Claw
+   Flash Rounds
+   Coin Of Deceit
+   Gilded Dagger
+   Gleaming Dagger
+   Starfury
+   Yoyos!
+   Bone Sword
+   Grenade
+   Raiders Talisman
+   Scuttlers Jewel
+   Crystalline
+   New Potions!
+   
+New Structures
+   Floating Island
+   Living Tree
+   Desert Shrine
+   
+New Biomes (with the biome pack addition)
+   Underground desert
+   Sunken Sea
+```
+
 
 ### 0.1.0
 
-<details open>
+<details closed>
 <summary> [Changelog] </summary>
 
 ```
