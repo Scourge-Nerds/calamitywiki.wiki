@@ -12,10 +12,14 @@ Currently 2 biomes have been added
 
 # Triva
 The biomes use the namespace "calamity" instead of "mc_calamity"
+
 The biomes are seperate from the main datapack because you can't remove the biome datapack once its added.
+
 All biome excusive loot is still obtainable when the biome datapack is unavaliable
+
  - Underground Desert: Underground under a regular desert/badlands
  - Sunken Sea: Drop the sunken compass into an aquafer (at least 50% water in a 10x10x10 above the item) in the desert.
+
 Antlion larva blocks are ment to spawn in the Underground Desert, but we're not sure if computer's can handle it.
 
 <br></br>
