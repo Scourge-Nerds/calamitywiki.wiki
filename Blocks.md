@@ -12,8 +12,8 @@ This is the complete list of furniture (as of main datapack's version [v0.1.0](h
 
 | Converting Station | Rarity | Tool | Description | Source | Stackable |
 | :-: | :-: | :-: | :-: | :-: | :-: |
-| [![](https://i.imgur.com/PCXp6lH.png "Extractinator block sprite")](https://i.imgur.com/2QoGiNh.png)<br>Extractinator</br> | White | ![](https://i.imgur.com/gbDuTFA.png "Pickaxe") | Turns trash into [materials](https://github.com/Scourge-Nerds/mc_calamity/wiki/Items#materials) | Underground Chest Loot | `64` |
-| [![](https://i.imgur.com/rMIuPUa.png "Piggy Bank block sprite")](https://i.imgur.com/hxCSeG4.png)<br>Piggy Bank</br> | White | None | Deposits, withdraws, and converts [Currency](https://minecraft.wiki/w/Emerald) | [Merchant](https://github.com/Scourge-Nerds/mc_calamity/wiki/Entities#merchant) | `64` |
+| [![](https://i.imgur.com/PCXp6lH.png "Extractinator block sprite")](https://i.imgur.com/2QoGiNh.png)<br>Extractinator</br> | White | ![](https://i.imgur.com/gbDuTFA.png "Pickaxe") | Turns trash into [materials](https://github.com/Scourge-Nerds/calamitywiki/wiki/Items#materials) | Underground Chest Loot | `64` |
+| [![](https://i.imgur.com/rMIuPUa.png "Piggy Bank block sprite")](https://i.imgur.com/hxCSeG4.png)<br>Piggy Bank</br> | White | None | Deposits, withdraws, and converts [Currency](https://minecraft.wiki/w/Emerald) | [Merchant](https://github.com/Scourge-Nerds/calamitywiki/wiki/Entities#merchant) | `64` |
 
 <br></br>
 ### Crafting Stations
@@ -28,12 +28,12 @@ Nearly all crafting stations are classified as **furniture**. There are currentl
 | Crafting Station | Rarity | Tool | Description | Source | Stackable |
 | :-: | :-: | :-: | :-: | :-: | :-: |
 | [![](https://i.imgur.com/9yVAQAB.png "Work Bench block sprite")](https://i.imgur.com/4nRT1yX.png)<br>[Work Bench](https://github.com/Scourge-Nerds/calamitywiki/wiki/Work-Bench)</br> | White | ![](https://i.imgur.com/Fs1r8z9.png "Axe") | Crafts items | Throwing a [stripped log](https://minecraft.wiki/w/Stripped_Log) ontop of a [crafting table](https://minecraft.wiki/w/Crafting_Table) | `64` |
-| [![](https://i.imgur.com/EJxxVfz.png "Forge block sprite")](https://i.imgur.com/vioM6bH.png)<br>Forge</br> | White | ![](https://i.imgur.com/gbDuTFA.png "Pickaxe") | Smelts materials | [Merchant](https://github.com/Scourge-Nerds/mc_calamity/wiki/Entities#merchant), Work Bench | `64` |
-| [![](https://i.imgur.com/5IioLmO.png "Crafting Anvil block sprite")](https://i.imgur.com/29OIatH.png)<br>Crafting Anvil</br> | White | ![](https://i.imgur.com/gbDuTFA.png "Pickaxe") | Crafts items | [Merchant](https://github.com/Scourge-Nerds/mc_calamity/wiki/Entities#merchant), Work Bench | `64` |
+| [![](https://i.imgur.com/EJxxVfz.png "Forge block sprite")](https://i.imgur.com/vioM6bH.png)<br>Forge</br> | White | ![](https://i.imgur.com/gbDuTFA.png "Pickaxe") | Smelts materials | [Merchant](https://github.com/Scourge-Nerds/calamitywiki/wiki/Entities#merchant), Work Bench | `64` |
+| [![](https://i.imgur.com/5IioLmO.png "Crafting Anvil block sprite")](https://i.imgur.com/29OIatH.png)<br>Crafting Anvil</br> | White | ![](https://i.imgur.com/gbDuTFA.png "Pickaxe") | Crafts items | [Merchant](https://github.com/Scourge-Nerds/calamitywiki/wiki/Entities#merchant), Work Bench | `64` |
 | [![](https://i.imgur.com/NlTc5nQ.png "Alchemy Table block sprite")](https://i.imgur.com/4j8p0JP.png) Alchemy Table | White | None | Crafts potions | TBA | `64` |
 | [![](https://i.imgur.com/V1y7pEU.png "Crafting Loom block sprite")](https://i.imgur.com/z8L4FDj.png)<br>Crafting Loom</br> | White | ![](https://i.imgur.com/Fs1r8z9.png "Axe") | Crafts materials | Underground Chest Loot, Work Bench | `64` |
 | [![](https://i.imgur.com/Dkfye7S.png "Cooking Pot block sprite")](https://i.imgur.com/KgIAqLf.png)<br>Cooking Pot</br> | White | None | Cooks food | Work Bench | `64` |
-| [![](https://i.imgur.com/eZ2dQfs.png "Tinkerer's Workshop block sprite")](https://i.imgur.com/VCM2RuQ.png)<br>[Tinkerer's Workshop](https://github.com/Scourge-Nerds/calamitywiki/wiki/Tinkerer's-Workshop)</br> | White | ![](https://i.imgur.com/Fs1r8z9.png "Axe") | Crafts accessories, Applies accessories to gear | [Goblin Tinkerer](https://github.com/Scourge-Nerds/mc_calamity/wiki/Entities#goblin-tinkerer) | `64` |
+| [![](https://i.imgur.com/eZ2dQfs.png "Tinkerer's Workshop block sprite")](https://i.imgur.com/VCM2RuQ.png)<br>[Tinkerer's Workshop](https://github.com/Scourge-Nerds/calamitywiki/wiki/Tinkerer's-Workshop)</br> | White | ![](https://i.imgur.com/Fs1r8z9.png "Axe") | Crafts accessories, Applies accessories to gear | [Goblin Tinkerer](https://github.com/Scourge-Nerds/calamitywiki/wiki/Entities#goblin-tinkerer) | `64` |
 | [![](https://i.imgur.com/nDyDWJj.png "Crimson Altar block sprite")](https://i.imgur.com/t223nGx.png)<br>[![](https://i.imgur.com/1f1fLQ2.png "Demon Altar block sprite")](https://i.imgur.com/hRt85Lm.png)</br><br>Altars</br> | White | None | Crafts items | Unobtainable | `64` |
 </details>
 

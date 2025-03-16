@@ -21,21 +21,21 @@ This ambitious datapack attempts to recreate the entire Terraria: Calamity Mod i
 
 | List |
 | :-: |
-| [![](https://i.imgur.com/NlTc5nQ.png "Alchemy Table")](https://github.com/Scourge-Nerds/mc_calamity/wiki/Blocks#crafting-stations) [![](https://i.imgur.com/Dkfye7S.png "Cooking Pot")](https://github.com/Scourge-Nerds/mc_calamity/wiki/Blocks#crafting-stations) [![](https://i.imgur.com/5IioLmO.png "Crafting Anvil")](https://github.com/Scourge-Nerds/mc_calamity/wiki/Blocks#crafting-stations) [![](https://i.imgur.com/V1y7pEU.png "Crafting Loom")](https://github.com/Scourge-Nerds/mc_calamity/wiki/Blocks#crafting-stations) [![](https://i.imgur.com/nDyDWJj.png "Crimson Altar")](https://github.com/Scourge-Nerds/mc_calamity/wiki/Blocks#crafting-stations) [![](https://i.imgur.com/km4xhNj.png "Deepslate Platinum Ore")](https://github.com/Scourge-Nerds/mc_calamity/wiki/Blocks#ores) [![](https://i.imgur.com/1f1fLQ2.png "Demon Altar")](https://github.com/Scourge-Nerds/mc_calamity/wiki/Blocks#crafting-stations) [![](https://i.imgur.com/PCXp6lH.png "Extractinator")](https://github.com/Scourge-Nerds/mc_calamity/wiki/Blocks#converting-stations) [![](https://i.imgur.com/EJxxVfz.png "Forge")](https://github.com/Scourge-Nerds/mc_calamity/wiki/Blocks#crafting-station) [![](https://i.imgur.com/rMIuPUa.png "Piggy Bank")](https://github.com/Scourge-Nerds/mc_calamity/wiki/Blocks#converting-stations) [![](https://i.imgur.com/fhUnOsI.png "Platinum Ore")](https://github.com/Scourge-Nerds/mc_calamity/wiki/Blocks#ores) [![](https://i.imgur.com/eZ2dQfs.png "Tinkerer's Workshop")](https://github.com/Scourge-Nerds/mc_calamity/wiki/Blocks#crafting-stations) [![](https://i.imgur.com/9yVAQAB.png "Work Bench")](https://github.com/Scourge-Nerds/mc_calamity/wiki/Blocks#crafting-stations) |
+| [![](https://i.imgur.com/NlTc5nQ.png "Alchemy Table")](https://github.com/Scourge-Nerds/calamitywiki/wiki/Blocks#crafting-stations) [![](https://i.imgur.com/Dkfye7S.png "Cooking Pot")](https://github.com/Scourge-Nerds/calamitywiki/wiki/Blocks#crafting-stations) [![](https://i.imgur.com/5IioLmO.png "Crafting Anvil")](https://github.com/Scourge-Nerds/calamitywiki/wiki/Blocks#crafting-stations) [![](https://i.imgur.com/V1y7pEU.png "Crafting Loom")](https://github.com/Scourge-Nerds/calamitywiki/wiki/Blocks#crafting-stations) [![](https://i.imgur.com/nDyDWJj.png "Crimson Altar")](https://github.com/Scourge-Nerds/calamitywiki/wiki/Blocks#crafting-stations) [![](https://i.imgur.com/km4xhNj.png "Deepslate Platinum Ore")](https://github.com/Scourge-Nerds/calamitywiki/wiki/Blocks#ores) [![](https://i.imgur.com/1f1fLQ2.png "Demon Altar")](https://github.com/Scourge-Nerds/calamitywiki/wiki/Blocks#crafting-stations) [![](https://i.imgur.com/PCXp6lH.png "Extractinator")](https://github.com/Scourge-Nerds/calamitywiki/wiki/Blocks#converting-stations) [![](https://i.imgur.com/EJxxVfz.png "Forge")](https://github.com/Scourge-Nerds/calamitywiki/wiki/Blocks#crafting-station) [![](https://i.imgur.com/rMIuPUa.png "Piggy Bank")](https://github.com/Scourge-Nerds/calamitywiki/wiki/Blocks#converting-stations) [![](https://i.imgur.com/fhUnOsI.png "Platinum Ore")](https://github.com/Scourge-Nerds/calamitywiki/wiki/Blocks#ores) [![](https://i.imgur.com/eZ2dQfs.png "Tinkerer's Workshop")](https://github.com/Scourge-Nerds/calamitywiki/wiki/Blocks#crafting-stations) [![](https://i.imgur.com/9yVAQAB.png "Work Bench")](https://github.com/Scourge-Nerds/calamitywiki/wiki/Blocks#crafting-stations) |
 
 <br></br>
 ### Entities
 
 | List |
 | :-: |
-| [![](https://i.imgur.com/jLnCt3L.png "Villagers")](https://github.com/Scourge-Nerds/mc_calamity/wiki/Entities#villagers) |
+| [![](https://i.imgur.com/jLnCt3L.png "Villagers")](https://github.com/Scourge-Nerds/calamitywiki/wiki/Entities#villagers) |
 
 <br></br>
 ### Items
 
 | List |
 | :-: |
-| [![](https://i.imgur.com/RMEAc8W.png "Aglet")](https://github.com/Scourge-Nerds/mc_calamity/wiki/Items#accessories) [![](https://i.imgur.com/z3AhNIn.png "Anklet of the Wind")](https://github.com/Scourge-Nerds/mc_calamity/wiki/Items#accessories) [![](https://i.imgur.com/LLQJO7E.png "Dunerider Boots")](https://github.com/Scourge-Nerds/mc_calamity/wiki/Items#accessories) [![](https://i.imgur.com/L54Xa7T.png "Hermes Boots")](https://github.com/Scourge-Nerds/mc_calamity/wiki/Items#accessories) [![](https://i.imgur.com/s2Muqu0.png "Lightning Boots")](https://github.com/Scourge-Nerds/mc_calamity/wiki/Items#accessories) [![](https://i.imgur.com/yatcF2s.png "Raw Platinum")](https://github.com/Scourge-Nerds/mc_calamity/wiki/Items#materials) [![](https://i.imgur.com/oWlQSeK.png "Rocket Boots")](https://github.com/Scourge-Nerds/mc_calamity/wiki/Items#accessories) [![](https://i.imgur.com/PlVJ9lo.png "Sapphire")](https://github.com/Scourge-Nerds/mc_calamity/wiki/Items#currency) [![](https://i.imgur.com/3i64JQi.png "Spectre Boots")](https://github.com/Scourge-Nerds/mc_calamity/wiki/Items#accessories) |
+| [![](https://i.imgur.com/RMEAc8W.png "Aglet")](https://github.com/Scourge-Nerds/calamitywiki/wiki/Items#accessories) [![](https://i.imgur.com/z3AhNIn.png "Anklet of the Wind")](https://github.com/Scourge-Nerds/calamitywiki/wiki/Items#accessories) [![](https://i.imgur.com/LLQJO7E.png "Dunerider Boots")](https://github.com/Scourge-Nerds/calamitywiki/wiki/Items#accessories) [![](https://i.imgur.com/L54Xa7T.png "Hermes Boots")](https://github.com/Scourge-Nerds/calamitywiki/wiki/Items#accessories) [![](https://i.imgur.com/s2Muqu0.png "Lightning Boots")](https://github.com/Scourge-Nerds/calamitywiki/wiki/Items#accessories) [![](https://i.imgur.com/yatcF2s.png "Raw Platinum")](https://github.com/Scourge-Nerds/calamitywiki/wiki/Items#materials) [![](https://i.imgur.com/oWlQSeK.png "Rocket Boots")](https://github.com/Scourge-Nerds/calamitywiki/wiki/Items#accessories) [![](https://i.imgur.com/PlVJ9lo.png "Sapphire")](https://github.com/Scourge-Nerds/calamitywiki/wiki/Items#currency) [![](https://i.imgur.com/3i64JQi.png "Spectre Boots")](https://github.com/Scourge-Nerds/calamitywiki/wiki/Items#accessories) |
 
 <br></br>
 ### Structures
@@ -53,12 +53,12 @@ This ambitious datapack attempts to recreate the entire Terraria: Calamity Mod i
 
 ### FAQ
 
-Check out the [FAQ](https://github.com/Scourge-Nerds/mc_calamity/wiki/FAQ)
+Check out the [FAQ](https://github.com/Scourge-Nerds/calamitywiki/wiki/FAQ)
 
 <br></br>
 ### History
 
-A full list of updates can be found [here](https://github.com/Scourge-Nerds/mc_calamity/wiki/Update-History)
+A full list of updates can be found [here](https://github.com/Scourge-Nerds/calamitywiki/wiki/Update-History)
 
 <br></br>
 ### Developemt Team

@@ -9,7 +9,7 @@
 | Reforge Item | |
 | Ruler | |
 | [![](https://i.imgur.com/tnNLRaO.png "Tinkerer's Workshop block sprite")](https://i.imgur.com/YuEOnJ1.png) [Tinkerer's Workshop](https://github.com/Scourge-Nerds/calamitywiki/wiki/Tinkerer's-Workshop) | [![](https://i.imgur.com/NuGP1i7.png "Smithing Table")](https://minecraft.wiki/w/File:Smithing_Table_JE2_BE2.png) [Smithing Table](https://minecraft.wiki/w/Smithing_Table) |
-| [![](https://i.imgur.com/oWlQSeK.png "Rocket Boots item sprite")](https://i.imgur.com/NEN2pkG.png) Rocket Boots | [![](https://i.imgur.com/PlVJ9lo.png "Sapphire item sprite")](https://i.imgur.com/foUu83J.png) [Sapphire](https://github.com/Scourge-Nerds/mc_calamity/wiki/Items#currency) x10|
+| [![](https://i.imgur.com/oWlQSeK.png "Rocket Boots item sprite")](https://i.imgur.com/NEN2pkG.png) Rocket Boots | [![](https://i.imgur.com/PlVJ9lo.png "Sapphire item sprite")](https://i.imgur.com/foUu83J.png) [Sapphire](https://github.com/Scourge-Nerds/calamitywiki/wiki/Items#currency) x10|
 | Stat Meter | |
 | Effect Meter | |
 
