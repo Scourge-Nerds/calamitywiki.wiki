@@ -2,7 +2,9 @@
 
 # Villagers
 
-### Goblin Tinkerer
+The Datapack currently add 5 new villager professions based on Terraria NPCs. They have a 15% chance to replace any naturally spawning villager or can be created using a Villager Certificate obtained from a Wandering Trader. 
+
+### Tinkerer
 
 | Trade Offer | Cost |
 | :- | :- |
