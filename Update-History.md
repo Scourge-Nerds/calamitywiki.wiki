@@ -131,11 +131,11 @@ New Biomes (with the biome pack addition)
    Underground desert
    Sunken Sea
 ```
-
+</details>
 
 ### 0.1.0
 
-<details closed>
+<details>
 <summary> [Changelog] </summary>
 
 ```
