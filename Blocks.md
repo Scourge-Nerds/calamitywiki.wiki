@@ -34,7 +34,8 @@ Nearly all crafting stations are classified as **furniture**. There are currentl
 | [![](https://i.imgur.com/V1y7pEU.png "Crafting Loom block sprite")](https://i.imgur.com/z8L4FDj.png)<br>Crafting Loom</br> | White | ![](https://i.imgur.com/Fs1r8z9.png "Axe") | Crafts materials | Underground Chest Loot, Work Bench | `64` |
 | [![](https://i.imgur.com/Dkfye7S.png "Cooking Pot block sprite")](https://i.imgur.com/KgIAqLf.png)<br>Cooking Pot</br> | White | None | Cooks food | Work Bench | `64` |
 | [![](https://i.imgur.com/eZ2dQfs.png "Tinkerer's Workshop block sprite")](https://i.imgur.com/VCM2RuQ.png)<br>[Tinkerer's Workshop](https://github.com/Scourge-Nerds/calamitywiki/wiki/Tinkerer's-Workshop)</br> | White | ![](https://i.imgur.com/Fs1r8z9.png "Axe") | Crafts accessories, Applies accessories to gear | [Goblin Tinkerer](https://github.com/Scourge-Nerds/calamitywiki/wiki/Entities#goblin-tinkerer) | `64` |
-| [![](https://i.imgur.com/nDyDWJj.png "Crimson Altar block sprite")](https://i.imgur.com/t223nGx.png)<br>[![](https://i.imgur.com/1f1fLQ2.png "Demon Altar block sprite")](https://i.imgur.com/hRt85Lm.png)</br><br>Altars</br> | White | None | Crafts items | Unobtainable | `64` |
+| [![](https://i.imgur.com/nDyDWJj.png "Crimson Altar block sprite")](https://i.imgur.com/t223nGx.png)<br>[![](https://i.imgur.com/1f1fLQ2.png "Demon Altar block sprite")](https://i.imgur.com/hRt85Lm.png)</br><br>Evil Altars</br> | White | None | Crafts items | Unobtainable | `64` |
+| TBA <br>Item Updater</br> | Rust | ![](https://i.imgur.com/gbDuTFA.png "Pickaxe") | Refreshes Items from previous datapack versions | From updating for the first time, or from an Evil Altar | `64` |
 </details>
 
 <br></br>
