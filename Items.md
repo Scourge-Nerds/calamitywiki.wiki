@@ -39,6 +39,7 @@ Another list of blocks :D
 
 <details closed>
 <summary> [List] </summary>
+
 | Item | Source | Stackable |
 | :-: | :-: | :-: |
 | ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/alchemy_table.png) <br>Alchemy Table</br> | TBA | 64 |
@@ -59,6 +60,7 @@ Another list of blocks :D
 | ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/piggy_bank.png) <br>Piggy Bank</br> | TBA | 64 |
 | ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/work_bench.png) <br>Work Bench</br> | TBA | 64 |
 | ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/wulfrum_lure.png) <br>Wulfrum Lure</br> | TBA | 64 |
+
 </details>
 
 <br></br>
@@ -69,6 +71,7 @@ TBA
 
 <details closed>
 <summary> [List] </summary>
+
 | Item | Stats | Effects | Source | Stackable |
 | :-: | :-: | :-: | :-: | :-:|
 | ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/apple_juice.png) <br>Apple Juice</br> | TBA | TBA | TBA | 64 |
@@ -86,6 +89,7 @@ TBA
 | ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/food/pineapple.png) <br>Pineapple</br> | TBA | TBA | TBA | 64 |
 | ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/food/raw_crab.png) <br>Raw Crab</br> | TBA | TBA | TBA | 64 |
 | ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/food/seafood_dinner.png) <br>Seafood Dinner</br> | TBA | TBA | TBA | 64 |
+
 </details>
 
 <br></br>
@@ -96,6 +100,7 @@ Materials can be used to craft various items in [crafting stations](https://gith
 
 <details open>
 <summary> [List] </summary>
+
 | Item | Source | Stackable |
 | :-: | :-: | :-: |
 | ![Sprite]() <br></br> | TBA | 64 |
@@ -138,6 +143,7 @@ Materials can be used to craft various items in [crafting stations](https://gith
 | ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/gif/soul_of_might) <br>Soul Of Might</br> | TBA | 64 |
 | ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/gif/soul_of_night) <br>Soul Of Night</br> | TBA | 64 |
 | ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/gif/soul_of_sight) <br>Soul Of Sight</br> | TBA | 64 |
+
 </details>
 
 <br></br>
@@ -147,6 +153,7 @@ This is a list of pickaxes, axes, shovels, and hoes.
 
 <details closed>
 <summary> [List] </summary>
+
 | Item | Stats | Effects | Source |
 | :-: | :-: | :-: | :-: | :-: |
 | ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/fossil_pickaxe.png) <br>Fossil Pickaxe</br> | TBA | TBA | TBA |
@@ -162,6 +169,7 @@ This is a list of pickaxes, axes, shovels, and hoes.
 | ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/snowsifter_hoe.png) <br>Snowsifter Hoe</br> | TBA | TBA | TBA |
 | ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/tideclam_shovel.png) <br>Tideclam Shovel</br> | TBA | TBA | TBA |
 | ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/wulfrum_drill.png) <br>Wulfrum Drill</br> | TBA | TBA | TBA |
+
 </details>
 
 <br></br>
@@ -172,7 +180,7 @@ Other usable items with various effects.
 
 <details closed>
 <summary> [List] </summary>
-</details>
+
 | Item | Use | Source | Stackable |
 | :-: | :-: | :-: | :-: |
 | ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/bottomless_honey_bucket.png) <br>Bottomless Honey Bucket</br> | TBA | TBA | 1 |
@@ -224,6 +232,9 @@ Other usable items with various effects.
 | ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/ultra_absorbant_sponge.png) <br>Ultra Absorbant Sponge</br> | TBA | TBA | 1 |
 | ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/villager_certificate.png) <br>Villager Certificate</br> | TBA | TBA | 1 |
 | ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/gif/spawn_egg.gif) <br>Spawn Egg.Gif</br> | TBA | TBA | 1 |
+
+</details>
+
 <br></br>
 
 ## Gear
@@ -256,6 +267,7 @@ Armor can be equipped.
 
 <details closed>
 <summary> [List] </summary>
+
 | Item | Stats | Bonuses | Source |
 | :-: | :-: | :-: | :-: |
 | ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/0x33_aviators.png) <br>0X33 Aviators</br> | TBA | TBA | TBA |
@@ -294,6 +306,7 @@ Armor can be equipped.
 | ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/wulfrum_chestplate.png) <br>Wulfrum Chestplate</br> | TBA | TBA | TBA |
 | ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/wulfrum_helmet.png) <br>Wulfrum Helmet</br> | TBA | TBA | TBA |
 | ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/wulfrum_leggings.png) <br>Wulfrum Leggings</br> | TBA | TBA | TBA |
+
 </details>
 
 <br></br>
@@ -304,6 +317,7 @@ Potions are items that grant you useful effects for a period of time.
 
 <details closed>
 <summary> [List] </summary>
+
 | Item | Effect | Source | Stackable |
 | :-: | :-: | :-: | :-: |
 | ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/potion/ceaseless_hunger_potion.png) <br>Ceaseless Hunger Potion</br> | TBA | TBA | 16 |
@@ -318,6 +332,7 @@ Potions are items that grant you useful effects for a period of time.
 | ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/potion/summoning_potion.png) <br>Summoning Potion</br> | TBA | TBA | 16 |
 | ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/potion/teleportation_potion.png) <br>Teleportation Potion</br> | TBA | TBA | 16 |
 | ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/potion/wrath_potion.png) <br>Wrath Potion</br> | TBA | TBA | 16 |
+
 </details>
 
 <br></br>
@@ -328,6 +343,7 @@ TBA
 
 <details closed>
 <summary> [List] </summary>
+
 | Item | Stats | Effects | Source | Stackable |
 | :-: | :-: | :-: | :-: | :-:|
 | ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/amethyst_staff.png) <br>Amethyst Staff</br> | TBA | TBA | TBA | 1 |
@@ -407,6 +423,7 @@ TBA
 | ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/weapon/wooden_yoyo.png) <br>Wooden Yoyo</br> | TBA | TBA | TBA | 1 |
 | ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/weapon/wulfrum_controller.png) <br>Wulfrum Controller</br> | TBA | TBA | TBA | 1 |
 | ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/weapon/wulfrum_knife.png) <br>Wulfrum Knife</br> | TBA | TBA | TBA | 1 |
+
 </details>
 
 <br></br>
@@ -437,6 +454,7 @@ Used for fishing
 
 <details closed>
 <summary> [List] </summary>
+
 | Item | Stats | Source | Stackable |
 | :-: | :-: | :-: | :-: |
 | ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/other/apprentice_bait.png) <br>Apprentice Bait</br> | TBA | TBA | 64 |
@@ -492,6 +510,7 @@ Used for fishing
 | ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/other/worm.png) <br>Worm</br> | TBA | TBA | 64 |
 | ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/other/yellow_dragonfly.png) <br>Yellow Dragonfly</br> | TBA | TBA | 64 |
 | ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/other/zebra_swallowtail_butterfly.png) <br>Zebra Swallowtail Butterfly</br> | TBA | TBA | 64 |
+
 </details>
 
 <br></br>
