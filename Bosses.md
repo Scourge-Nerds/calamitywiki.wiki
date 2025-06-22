@@ -8,14 +8,14 @@ The Eye of Cthulhu is one of the first bosses you can fight. It can randomly spa
 | ![Eye of Cthulhu](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/models/eye_of_cthulhu.png)|
 | ❤️: 300 |
 | ⚔️: 3 (phase 1), 6 (phase 2) |
-| 🛡️: 0 |
+| 🛡️: 5 (phase 1), 0 (phase 2)|
 | Size: 1.53 x 1.53|
 
 ### Spawning
-The Eye of Cthulhu can be summoned manually using a suspicious looking eye at night (specify whennightstarts) in the overworld. Only one can be summoned at a time.
+The Eye of Cthulhu can be summoned manually using a suspicious looking eye at night (day tick 12542, or 6:32 PM according to a watch) in the overworld. Only one can be summoned at a time.
 It also has a 1/3 (33.33%) chance of spawning naturally each night if the following conditions apply:
  - The player has not yet defeated the Eye of Cthulhu.
- - The player has at least 10 armor points (check)
+ - The player has at least 10 armor points
 
 if spawning naturally, its arrival is announced by the status message "You feel an evil presence watching you...". The Eye of Cthulhu spawns exactly 90 seconds after this status message was displayed. If the player is underneath any block or in a dimension other than the Overworld, the Eye of Cthulhu will not spawn.
     
@@ -23,9 +23,9 @@ if spawning naturally, its arrival is announced by the status message "You feel 
 ### Behavior
 The Eye of Cthulhu has two phases. During the first, it attempts to float directly above the player while spawning 3 Servants of Cthulhu, maximum of 5. Afterward, it charges at the player three times in succession, before repeating the cycle.
 
-When the Eye of Cthulhu falls below 50% (150 ❤️), it spins in place and transforms into its second form. The Eye has two attacks in this phase, one which rams the player more aggressively three times, and another where it does an extended dash that also spawns 2 Servants of Cthulhu. The Eye of Cthulhu hangs in the air for a period between each attack. Its contact damage increases from 3 to 6 but armor reduces to 0 (check). It also now lets out a roar every time it charges.
+When the Eye of Cthulhu falls below 50% (150 ❤️), it spins in place and transforms into its second form. The Eye has two attacks in this phase, one which rams the player more aggressively three times, and another where it does an extended dash that also spawns 2 Servants of Cthulhu. The Eye of Cthulhu hangs in the air for a period between each attack. Its contact damage increases from 3 to 6 but armor reduces to 0. It also now lets out a roar every time it charges.
 
-If the Eye of Cthulhu is not defeated by dawn (CHECK TIME!!!), if all players die, or if it gets too far away, it will fly up and despawn.
+If the Eye of Cthulhu is not defeated by dawn (day tick 23460, or 5:27 AM according to a watch), if all players die, or if it gets too far away, it will fly up and despawn.
 
 ### Data and Assets
 
@@ -103,4 +103,5 @@ Upon reaching 50% health, Desert Scourge will occasionally roar and lunge out of
 
 # Trivia
  - The current Desert Scourge model is based off of the Desert Scourge sprite by HeartPlusUp, but the AI is still based off of Desert Scourge before the resprite.
- -  Desert Scourge was the first feature added to this datapack.
+ - Desert Scourge was the first feature added to this datapack.
+ - The Eye of Cthulhu wont leave at dawn if it is raining. This is a bug.
