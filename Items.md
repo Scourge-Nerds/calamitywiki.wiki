@@ -13,6 +13,9 @@ TBA
 
 <details closed>
 <summary> [List] </summary>
+</details>
+
+<br></br>
 ### Fish
 
 Fish can be fish from fishing.
@@ -20,6 +23,7 @@ Fish can be fish from fishing.
 
 <details closed>
 <summary> [List] </summary>
+
 | Item | Use | Source | Stackable |
 | :-: | :-: | :-: | :-: || [![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/fish/aldebaran_alewife.png)] <br>Aldebaran Alewife</br> | TBA | TBA | 64 |
 | [![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/fish/armored_cavefish.png)] <br>Armored Cavefish</br> | TBA | TBA | 64 |
@@ -131,8 +135,10 @@ Fish can be fish from fishing.
 | [![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/fish/unicorn_fish.png)] <br>Unicorn Fish</br> | TBA | TBA | 1 |
 | [![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/fish/wyverntail.png)] <br>Wyverntail</br> | TBA | TBA | 1 |
 | [![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/fish/zombie_fish.png)] <br>Zombie Fish</br> | TBA | TBA | 1 |
+
 </details>
 
+<br></br>
 ### Food
 
 TBA
