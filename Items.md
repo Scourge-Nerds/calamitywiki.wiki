@@ -105,7 +105,7 @@ Materials can be used to craft various items in [crafting stations](https://gith
 | :-: | :-: | :-: |
 | ![Sprite]() <br></br> | TBA | 64 |
 | ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/pearl_shard.png) <br>Pearl Shard</br> | TBA | 64 |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/gif/blood_orb) <br>Blood Orb</br> | TBA | 64 |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/gif/blood_orb.gif) <br>Blood Orb</br> | TBA | 64 |
 | ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/material/antlion_mandible.png) <br>Antlion Mandible</br> | TBA | 64 |
 | ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/material/black_lens.png) <br>Black Lens</br> | TBA | 64 |
 | ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/material/crimtane_ingot.png) <br>Crimtane Ingot</br> | TBA | 64 |
@@ -136,13 +136,13 @@ Materials can be used to craft various items in [crafting stations](https://gith
 | ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/material/terramine.png) <br>Terramine</br> | TBA | 64 |
 | ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/material/tungsten_ingot.png) <br>Tungsten Ingot</br> | TBA | 64 |
 | ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/material/wulfrum_metal_scrap.png) <br>Wulfrum Metal Scrap</br> | TBA | 64 |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/gif/stormlion_mandible) <br>Stormlion Mandible</br> | TBA | 64 |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/gif/soul_of_flight) <br>Soul Of Flight</br> | TBA | 64 |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/gif/soul_of_fright) <br>Soul Of Fright</br> | TBA | 64 |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/gif/soul_of_light) <br>Soul Of Light</br> | TBA | 64 |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/gif/soul_of_might) <br>Soul Of Might</br> | TBA | 64 |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/gif/soul_of_night) <br>Soul Of Night</br> | TBA | 64 |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/gif/soul_of_sight) <br>Soul Of Sight</br> | TBA | 64 |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/gif/stormlion_mandible.gif) <br>Stormlion Mandible</br> | TBA | 64 |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/gif/soul_of_flight.gif) <br>Soul Of Flight</br> | TBA | 64 |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/gif/soul_of_fright.gif) <br>Soul Of Fright</br> | TBA | 64 |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/gif/soul_of_light.gif) <br>Soul Of Light</br> | TBA | 64 |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/gif/soul_of_might.gif) <br>Soul Of Might</br> | TBA | 64 |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/gif/soul_of_night.gif) <br>Soul Of Night</br> | TBA | 64 |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/gif/soul_of_sight.gif) <br>Soul Of Sight</br> | TBA | 64 |
 
 </details>
 
@@ -231,7 +231,7 @@ Other usable items with various effects.
 | ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/weather_radio.png) <br>Weather Radio</br> | TBA | TBA | 1 |
 | ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/ultra_absorbant_sponge.png) <br>Ultra Absorbant Sponge</br> | TBA | TBA | 1 |
 | ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/villager_certificate.png) <br>Villager Certificate</br> | TBA | TBA | 1 |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/gif/spawn_egg.gif) <br>Spawn Egg.Gif</br> | TBA | TBA | 1 |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/gif/spawn_egg.gif) <br>Spawn Egg</br> | TBA | TBA | 1 |
 
 </details>
 
