@@ -13,8 +13,9 @@ This isn't a complete list of items (as of main datapack's version [v0.1.0](http
 
 Ammo is a consumable item used by many ranged weapons. Arrows are used by bows, and Bullets are used by guns.
 
-<details open>
+<details closed>
 <summary> [List] </summary>
+
 | Item | Stats | Effects | Source | Stackable |
 | :-: | :-: | :-: | :-: | :-: |
 | ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/empty_bullet.png) <br>Empty Bullet</br> | TBA | TBA | TBA | 64 |
@@ -27,6 +28,7 @@ Ammo is a consumable item used by many ranged weapons. Arrows are used by bows, 
 | ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/musket_ball.png) <br>Musket Ball</br> | TBA | TBA | TBA | 64 |
 | ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/silver_bullet.png) <br>Silver Bullet</br> | TBA | TBA | TBA | 64 |
 | ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/unholy_arrow.png) <br>Unholy Arrow</br> | TBA | TBA | TBA | 64 |
+
 </details>
 
 <br></br>
