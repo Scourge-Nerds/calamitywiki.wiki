@@ -522,7 +522,6 @@ Fish can be fish from fishing.
 
 | Item | Use | Source | Stackable |
 | :-: | :-: | :-: | :-: |
-
 | ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/fish/aldebaran_alewife.png) <br>Aldebaran Alewife</br> | TBA | TBA | 64 |
 | ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/fish/armored_cavefish.png) <br>Armored Cavefish</br> | TBA | TBA | 64 |
 | ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/fish/atlantic_cod.png) <br>Atlantic Cod</br> | TBA | TBA | 64 |
