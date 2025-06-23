@@ -7,8 +7,8 @@ The Eye of Cthulhu is one of the first bosses you can fight. It can randomly spa
 | :-: |
 | ![Eye of Cthulhu](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/models/eye_of_cthulhu.png)|
 | ❤️: 300 |
-| ⚔️: 3 (phase 1),</br> 6 (phase 2) |
-| 🛡️: 5 (phase 1),</br> 0 (phase 2)|
+| ⚔️: 3 (phase 1),<br> 6 (phase 2) |
+| 🛡️: 5 (phase 1),<br> 0 (phase 2)|
 | Size: 1.53 x 1.53|
 
 ### Spawning
@@ -75,7 +75,7 @@ While Desert Scourge is alive, a noteblock remix of Guardian of the Former Seas 
 | :-: |
 | ![Desert Scourge](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/models/desert_scourge.png)|
 | ❤️: 200 |
-| ⚔️: 8 (head),</br> 4 (body) |
+| ⚔️: 8 (head),<br> 4 (body) |
 | 🛡️: 0 |
 | Size: 1.95 x 2.2, 20 Segments |
 
