@@ -18,7 +18,7 @@ Ammo is a consumable item used by many ranged weapons. Arrows are used by bows, 
 
 | Item | Stats | Effects | Source | Stackable |
 | :-: | :-: | :-: | :-: | :-: |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/empty_bullet.png) <br>Empty Bullet</br> | TBA | TBA | TBA | 64 |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/empty_bullet.png) <br>Empty Bullet</br> | N/A | N/A | [Arms Dealer] (https://github.com/Scourge-Nerds/calamitywiki/wiki/Entities#villagers) | 64 |
 | ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/flaming_arrow.png) <br>Flaming Arrow</br> | TBA | TBA | TBA | 64 |
 | ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/flash_round.png) <br>Flash Round</br> | TBA | TBA | TBA | 64 |
 | ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/golden_bullet.png) <br>Golden Bullet</br> | TBA | TBA | TBA | 64 |
