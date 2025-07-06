@@ -12,7 +12,7 @@ The Eye of Cthulhu is one of the first bosses you can fight. It can randomly spa
 | Size: 1.53 x 1.53|
 
 ### Spawning
-The Eye of Cthulhu can be summoned manually using a suspicious looking eye at night (day tick 12542, or 6:32 PM according to a watch) in the overworld. Only one can be summoned at a time.
+The Eye of Cthulhu can be summoned manually using a Suspicious Looking Eye at night (day tick 12542, or 6:32 PM according to a watch) in the overworld. Only one can be summoned at a time.
 It also has a 1/3 (33.33%) chance of spawning naturally each night if the following conditions apply:
  - The player has not yet defeated the Eye of Cthulhu.
  - The player has at least 10 armor points
@@ -51,7 +51,7 @@ While King Slime is alive, a noteblock remix of Gelatinous Dynasty will play.
 | Size: all of them|
 
 ### Spawning
-King slime can be manually spawned with a slime crown in any biome or dimension. Only one can be summoned at a time.
+King slime can be manually spawned with a Slime Crown in any biome or dimension. Only one can be summoned at a time.
 King slime will also spawn during a slime rain once 40 slimes from the event are killed. You can tell if a slime is from the event when hearing a pling when killing it. The spawning of King Slime immediately ends the slime rain.
 
 ### Behavior
@@ -79,8 +79,8 @@ While Desert Scourge is alive, a noteblock remix of Guardian of the Former Seas 
 | 🛡️: 0 |
 | Size: 1.95 x 2.2, 20 Segments |
 
-### Spawning (more specific and per biome)
-Desert Scourge can be summoned manually using a desert medallion in any desert or badlands biome. Only one can be summoned at a time.
+### Spawning
+Desert Scourge can be summoned manually using a Desert Medallion in any desert or badlands biome. Only one can be summoned at a time.
 When summoned, 2 Desert Nuisances will spawn alongside the boss. Desert Scourge will spawn 20 blocks beneath you.
 
 ### Behavior
