@@ -73,21 +73,20 @@ TBA
 
 | Item | Stats | Effects | Source | Stackable |
 | :-: | :-: | :-: | :-: | :-:|
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/apple_juice.png) <br>Apple Juice</br> | TBA | TBA | TBA | 64 |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/cooked_shrimp.png) <br>Cooked Shrimp</br> | TBA | TBA | TBA | 64 |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/fruit_juice.png) <br>Fruit Juice</br> | TBA | TBA | TBA | 64 |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/marshmallow_on_a_stick.png) <br>Marshmallow On A Stick</br> | TBA | TBA | TBA | 64 |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/food/bowl_of_soup.png) <br>Bowl Of Soup</br> | TBA | TBA | TBA | 64 |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/food/cooked_crab.png) <br>Cooked Crab</br> | TBA | TBA | TBA | 64 |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/food/cooked_fish.png) <br>Cooked Fish</br> | TBA | TBA | TBA | 64 |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/food/cooked_marshmallow.png) <br>Cooked Marshmallow</br> | TBA | TBA | TBA | 64 |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/food/crab_stew.png) <br>Crab Stew</br> | TBA | TBA | TBA | 64 |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/food/fruit_salad.png) <br>Fruit Salad</br> | TBA | TBA | TBA | 64 |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/food/golden_pineapple.png) <br>Golden Pineapple</br> | TBA | TBA | TBA | 64 |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/food/marshmallow.png) <br>Marshmallow</br> | TBA | TBA | TBA | 64 |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/food/pineapple.png) <br>Pineapple</br> | TBA | TBA | TBA | 64 |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/food/raw_crab.png) <br>Raw Crab</br> | TBA | TBA | TBA | 64 |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/food/seafood_dinner.png) <br>Seafood Dinner</br> | TBA | TBA | TBA | 64 |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/apple_juice.png) <br>Apple Juice</br> | 3 Nutrition <br> 2.4 Saturation | N/A | Crafting | 16 |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/fruit_juice.png) <br>Fruit Juice</br> | 7 Nutrition <br> 5 Saturation | N/A | Crafting | 16 |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/marshmallow_on_a_stick.png) <br>Marshmallow On A Stick</br> | N/A | N/A | Crafting | 1 |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/food/bowl_of_soup.png) <br>Bowl Of Soup</br> | 6 Nutrition <br> 7.2 Saturation | Applies Well Fed II (30:00) | TBA | 1 |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/food/cooked_crab.png) <br>Cooked Crab</br> | 5 Nutrition <br> 6 Saturation | N/A | Crafting | 64 |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/food/cooked_fish.png) <br>Cooked Fish</br> | 6 Nutrition <br> 9.6 Saturation | N/A | Crafting | 64 |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/food/cooked_marshmallow.png) <br>Cooked Marshmallow</br> | 3 Nutrition <br> 0.5 Saturation | Applies Well Fed (10:00) | Holding a Marshmallow on a Stick over a campfire | 64 |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/food/crab_stew.png) <br>Crab Stew</br> | 10 Nutrition <br> 12 Saturation | N/A | Crafting | 1 |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/food/fruit_salad.png) <br>Fruit Salad</br> | 6 Nutrition <br> 7.2 Saturation | N/A | Crafting | 4 |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/food/golden_pineapple.png) <br>Golden Pineapple</br> | 8 Nutrition <br> 14 Saturation | Haste (4:00) <br> Jump Boost IV (4:00) <br> Luck (4:00) <br> Speed (4:00) | Im not telling you | 64 |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/food/marshmallow.png) <br>Marshmallow</br> | 1 Nutrition <br> 0.2 Saturation | N/A | [Merchant](https://github.com/Scourge-Nerds/calamitywiki/wiki/Entities#merchant) | 64 |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/food/pineapple.png) <br>Pineapple</br> | 4 Nutrition <br> 5 Saturation | N/A | Underground Cabins | 64 |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/food/raw_crab.png) <br>Raw Crab</br> | 2 Nutrition <br> 5 Saturation | N/A | Crabs | 64 |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/food/seafood_dinner.png) <br>Seafood Dinner</br> | 12 Nutrition <br> 10.4 Saturation | N/A | Crafting | 64 |
 
 </details>
 
