@@ -23,11 +23,11 @@ Ammo is a consumable item used by many ranged weapons. Arrows are used by bows, 
 | ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/flash_round.png) <br>Flash Round</br> | +1 Range Damage | Applies Blindness, Slowness, Nausea for 2 seconds | Crafting | 64 |
 | ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/golden_bullet.png) <br>Golden Bullet</br> | +1 Range Damage | TBA | TBA | 64 |
 | ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/frostburn_arrow.png) <br>Frostburn Arrow</br> | TBA | TBA | TBA | 64 |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/jesters_arrow.png) <br>Jesters Arrow</br> | +1 Range Damage </br> +10 Arrow Piercing | Arrow doesn't fall | N/A | 64 |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/jesters_arrow.png) <br>Jesters Arrow</br> | +1 Range Damage <br> +10 Arrow Piercing | Arrow doesn't fall | N/A | 64 |
 | ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/marksman_round.png) <br>Marksman Round</br> | +2 Range Damage | Can ricochet of midair gems | Crafting | 64 |
 | ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/musket_ball.png) <br>Musket Ball</br> | +0 Range Damage | N/A | [Arms Dealer](https://github.com/Scourge-Nerds/calamitywiki/wiki/Entities#villagers) | 64 |
 | ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/silver_bullet.png) <br>Silver Bullet</br> | +1 Range Damage | N/A | [Arms Dealer](https://github.com/Scourge-Nerds/calamitywiki/wiki/Entities#villagers) | 64 |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/unholy_arrow.png) <br>Unholy Arrow</br> | +1 Range Damage </br> +1 Arrow Piercing | N/A | [Eye of Cthulhu](https://github.com/Scourge-Nerds/calamitywiki/wiki/Bosses#eye-of-cthulhu) | 64 |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/unholy_arrow.png) <br>Unholy Arrow</br> | +1 Range Damage <br></br> +1 Arrow Piercing | N/A | [Eye of Cthulhu](https://github.com/Scourge-Nerds/calamitywiki/wiki/Bosses#eye-of-cthulhu) | 64 |
 
 </details>
 
