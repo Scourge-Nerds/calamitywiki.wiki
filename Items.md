@@ -20,9 +20,8 @@ Ammo is a consumable item used by many ranged weapons. Arrows are used by bows, 
 | :-: | :-: | :-: | :-: | :-: |
 | ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/empty_bullet.png) <br>Empty Bullet</br> | N/A | N/A | [Arms Dealer](https://github.com/Scourge-Nerds/calamitywiki/wiki/Entities#villagers) | 64 |
 | ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/flaming_arrow.png) <br>Flaming Arrow</br> | +0 Range Damage | Sets enemies on fire | Underground Cabins | 64 |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/flash_round.png) <br>Flash Round</br> | +1 Range Damage | Applies Blindness, Slowness, Nausea for 2 seconds | Crafting | 64 |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/golden_bullet.png) <br>Golden Bullet</br> | +1 Range Damage | TBA | TBA | 64 |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/frostburn_arrow.png) <br>Frostburn Arrow</br> | TBA | TBA | TBA | 64 |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/flash_round.png) <br>Flash Round</br> | +1 Range Damage | Inflicts Blindness, Slowness, Nausea for 2 seconds | Crafting | 64 |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/golden_bullet.png) <br>Golden Bullet</br> | +1 Range Damage | Inflicts Midas for 5 seconds | Crafting | 64 |
 | ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/jesters_arrow.png) <br>Jesters Arrow</br> | +1 Range Damage <br> +10 Arrow Piercing | Arrow doesn't fall | N/A | 64 |
 | ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/marksman_round.png) <br>Marksman Round</br> | +2 Range Damage | Can ricochet of midair gems | Crafting | 64 |
 | ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/musket_ball.png) <br>Musket Ball</br> | +0 Range Damage | N/A | [Arms Dealer](https://github.com/Scourge-Nerds/calamitywiki/wiki/Entities#villagers) | 64 |
