@@ -152,20 +152,20 @@ This is a list of pickaxes, axes, shovels, and hoes.
 <summary> [List] </summary>
 
 | Item | Stats | Effects | Source |
-| :-: | :-: | :-: | :-: | :-: |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/fossil_pickaxe.png) <br>Fossil Pickaxe</br> | TBA | TBA | TBA | TBA |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/platinum_pickaxe.png) <br>Platinum Pickaxe</br> | TBA | TBA | TBA | TBA |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/platinum_shovel.png) <br>Platinum Shovel</br> | TBA | TBA | TBA | TBA |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/platinum_axe.png) <br>Platinum Axe</br> | TBA | TBA | TBA | TBA |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/platinum_hoe.png) <br>Platinum Hoe</br> | TBA | TBA | TBA | TBA |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/tungsten_axe.png) <br>Tungsten Axe</br> | TBA | TBA | TBA | TBA |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/tungsten_hoe.png) <br>Tungsten Hoe</br> | TBA | TBA | TBA | TBA |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/tungsten_pickaxe.png) <br>Tungsten Pickaxe</br> | TBA | TBA | TBA | TBA |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/tungsten_shovel.png) <br>Tungsten Shovel</br> | TBA | TBA | TBA | TBA |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/reefclaw_hamaxe.png) <br>Reefclaw Hamaxe</br> | TBA | TBA | TBA | TBA |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/snowsifter_hoe.png) <br>Snowsifter Hoe</br> | TBA | TBA | TBA | TBA |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/tideclam_shovel.png) <br>Tideclam Shovel</br> | TBA | TBA | TBA | TBA |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/wulfrum_drill.png) <br>Wulfrum Drill</br> | TBA | TBA | TBA | TBA |
+| :-: | :-: | :-: | :-: |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/fossil_pickaxe.png) <br>Fossil Pickaxe</br> | TBA | TBA | TBA |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/platinum_pickaxe.png) <br>Platinum Pickaxe</br> | TBA | TBA | TBA |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/platinum_shovel.png) <br>Platinum Shovel</br> | TBA | TBA | TBA |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/platinum_axe.png) <br>Platinum Axe</br> | TBA | TBA | TBA |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/platinum_hoe.png) <br>Platinum Hoe</br> | TBA | TBA | TBA |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/tungsten_axe.png) <br>Tungsten Axe</br> | TBA | TBA | TBA |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/tungsten_hoe.png) <br>Tungsten Hoe</br> | TBA | TBA | TBA |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/tungsten_pickaxe.png) <br>Tungsten Pickaxe</br> | TBA | TBA | TBA |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/tungsten_shovel.png) <br>Tungsten Shovel</br> | TBA | TBA | TBA |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/reefclaw_hamaxe.png) <br>Reefclaw Hamaxe</br> | TBA | TBA | TBA |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/snowsifter_hoe.png) <br>Snowsifter Hoe</br> | TBA | TBA | TBA |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/tideclam_shovel.png) <br>Tideclam Shovel</br> | TBA | TBA | TBA |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/wulfrum_drill.png) <br>Wulfrum Drill</br> | TBA | TBA | TBA |
 
 </details>
 
