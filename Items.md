@@ -101,45 +101,44 @@ Materials can be used to craft various items in [crafting stations](https://gith
 
 | Item | Source | Stackable |
 | :-: | :-: | :-: |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/pearl_shard.png) <br>Pearl Shard</br> | TBA | 64 |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/gif/blood_orb.gif) <br>Blood Orb</br> | TBA | 64 |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/material/antlion_mandible.png) <br>Antlion Mandible</br> | TBA | 64 |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/material/black_lens.png) <br>Black Lens</br> | TBA | 64 |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/material/crimtane_ingot.png) <br>Crimtane Ingot</br> | TBA | 64 |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/material/demonite_ingot.png) <br>Demonite Ingot</br> | TBA | 64 |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/material/energy_core.png) <br>Energy Core</br> | TBA | 64 |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/material/essence_of_eleum.png) <br>Essence Of Eleum</br> | TBA | 64 |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/material/essence_of_havoc.png) <br>Essence Of Havoc</br> | TBA | 64 |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/material/essence_of_sunlight.png) <br>Essence Of Sunlight</br> | TBA | 64 |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/material/gold_dust.png) <br>Gold Dust</br> | TBA | 64 |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/material/illegal_gun_parts.png) <br>Illegal Gun Parts</br> | TBA | 64 |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/material/lens.png) <br>Lens</br> | TBA | 64 |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/material/lonsdaleite.png) <br>Lonsdaleite</br> | TBA | 64 |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/material/navystone_pebbles.png) <br>Navystone Pebbles</br> | TBA | 64 |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/material/platinum_ingot.png) <br>Platinum Ingot</br> | TBA | 64 |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/material/prism_shard.png) <br>Prism Shard</br> | TBA | 64 |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/material/raw_crimtane.png) <br>Raw Crimtane</br> | TBA | 64 |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/material/raw_demonite.png) <br>Raw Demonite</br> | TBA | 64 |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/material/raw_platinum.png) <br>Raw Platinum</br> | Platinum Ore | 64 |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/material/raw_tungsten.png) <br>Raw Tungsten</br> | TBA | 64 |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/material/ruby.png) <br>Ruby</br> | TBA | 64 |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/material/sapphire.png) <br>Sapphire</br> | TBA | 64 |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/material/sea_prism.png) <br>Sea Prism</br> | TBA | 64 |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/material/sea_remains.png) <br>Sea Remains</br> | TBA | 64 |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/material/shark_fin.png) <br>Shark Fin</br> | TBA | 64 |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/material/silk.png) <br>Silk</br> | TBA | 64 |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/material/slik.png) <br>Slik</br> | TBA | 64 |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/material/sturdy_fossil.png) <br>Sturdy Fossil</br> | TBA | 64 |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/material/terramine.png) <br>Terramine</br> | TBA | 64 |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/material/tungsten_ingot.png) <br>Tungsten Ingot</br> | TBA | 64 |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/material/wulfrum_metal_scrap.png) <br>Wulfrum Metal Scrap</br> | TBA | 64 |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/gif/stormlion_mandible.gif) <br>Stormlion Mandible</br> | TBA | 64 |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/gif/soul_of_flight.gif) <br>Soul Of Flight</br> | TBA | 64 |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/gif/soul_of_fright.gif) <br>Soul Of Fright</br> | TBA | 64 |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/gif/soul_of_light.gif) <br>Soul Of Light</br> | TBA | 64 |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/gif/soul_of_might.gif) <br>Soul Of Might</br> | TBA | 64 |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/gif/soul_of_night.gif) <br>Soul Of Night</br> | TBA | 64 |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/gif/soul_of_sight.gif) <br>Soul Of Sight</br> | TBA | 64 |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/pearl_shard.png) <br>Pearl Shard</br> | Extracting Sea Remains | 64 |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/gif/blood_orb.gif) <br>Blood Orb</br> | Blood Moon enemies | 64 |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/material/antlion_mandible.png) <br>Antlion Mandible</br> | Antlion| 64 |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/material/black_lens.png) <br>Black Lens</br> | Black Demon Eyes | 64 |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/material/crimtane_ingot.png) <br>Crimtane Ingot</br> | Crafting | 64 |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/material/demonite_ingot.png) <br>Demonite Ingot</br> | Crafting | 64 |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/material/energy_core.png) <br>Energy Core</br> | Wulfrum enemies when supercharged | 64 |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/material/essence_of_eleum.png) <br>Essence Of Eleum</br> | N/A | 64 |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/material/essence_of_havoc.png) <br>Essence Of Havoc</br> | N/A | 64 |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/material/essence_of_sunlight.png) <br>Essence Of Sunlight</br> | N/A | 64 |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/material/gold_dust.png) <br>Gold Dust</br> | [Merchant](https://github.com/Scourge-Nerds/calamitywiki/wiki/Entities#merchant) | 64 |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/material/illegal_gun_parts.png) <br>Illegal Gun Parts</br> | Arms Dealer | 64 |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/material/lens.png) <br>Lens</br> | Demon Eyes | 64 |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/material/lonsdaleite.png) <br>Lonsdaleite</br> | Piggy Bank | 64 |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/material/navystone_pebbles.png) <br>Navystone Pebbles</br> | Sunken Sea enemies | 64 |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/material/platinum_ingot.png) <br>Platinum Ingot</br> | Crafting | 64 |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/material/prism_shard.png) <br>Prism Shard</br> | Sunken Sea enemies | 64 |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/material/raw_crimtane.png) <br>Raw Crimtane</br> | [Eye of Cthulhu](https://github.com/Scourge-Nerds/calamitywiki/wiki/Bosses#eye-of-cthulhu) in the west half of the world | 64 |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/material/raw_demonite.png) <br>Raw Demonite</br> | [Eye of Cthulhu](https://github.com/Scourge-Nerds/calamitywiki/wiki/Bosses#eye-of-cthulhu) in the east half of the world | 64 |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/material/raw_platinum.png) <br>Raw Platinum</br> | Platinum Ore (unused), Underground Cabins, or extracting Gravel | 64 |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/material/raw_tungsten.png) <br>Raw Tungsten</br> | Tungsten Ore (unused), Underground Cabins, or extracting Gravel | 64 |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/material/ruby.png) <br>Ruby</br> | Piggy Bank or Pinky | 64 |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/material/sapphire.png) <br>Sapphire</br> | Piggy Bank | 64 |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/material/sea_prism.png) <br>Sea Prism</br> | Crafting | 64 |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/material/sea_remains.png) <br>Sea Remains</br> | [Desert Scourge](https://github.com/Scourge-Nerds/calamitywiki/wiki/Bosses#desert-scourge) | 64 |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/material/shark_fin.png) <br>Shark Fin</br> | Sharks | 64 |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/material/silk.png) <br>Silk</br> | Crafting | 64 |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/material/sturdy_fossil.png) <br>Sturdy Fossil</br> | Tomb Crawlers and Cnidrion | 64 |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/material/terramine.png) <br>Terramine</br> | N/A | 64 |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/material/tungsten_ingot.png) <br>Tungsten Ingot</br> | Crafting | 64 |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/material/wulfrum_metal_scrap.png) <br>Wulfrum Metal Scrap</br> | Wulfrum Enemies | 64 |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/gif/stormlion_mandible.gif) <br>Stormlion Mandible</br> | Stormlion | 64 |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/gif/soul_of_flight.gif) <br>Soul Of Flight</br> | Ender Dragon | 64 |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/gif/soul_of_fright.gif) <br>Soul Of Fright</br> | N/A | 64 |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/gif/soul_of_light.gif) <br>Soul Of Light</br> | Elder Guardian | 64 |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/gif/soul_of_might.gif) <br>Soul Of Might</br> | N/A | 64 |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/gif/soul_of_night.gif) <br>Soul Of Night</br> | Warden | 64 |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/gif/soul_of_sight.gif) <br>Soul Of Sight</br> | N/A | 64 |
 
 </details>
 
@@ -153,19 +152,23 @@ This is a list of pickaxes, axes, shovels, and hoes.
 
 | Item | Stats | Effects | Source |
 | :-: | :-: | :-: | :-: |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/fossil_pickaxe.png) <br>Fossil Pickaxe</br> | TBA | TBA | TBA |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/platinum_pickaxe.png) <br>Platinum Pickaxe</br> | TBA | TBA | TBA |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/platinum_shovel.png) <br>Platinum Shovel</br> | TBA | TBA | TBA |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/platinum_axe.png) <br>Platinum Axe</br> | TBA | TBA | TBA |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/platinum_hoe.png) <br>Platinum Hoe</br> | TBA | TBA | TBA |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/tungsten_axe.png) <br>Tungsten Axe</br> | TBA | TBA | TBA |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/tungsten_hoe.png) <br>Tungsten Hoe</br> | TBA | TBA | TBA |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/tungsten_pickaxe.png) <br>Tungsten Pickaxe</br> | TBA | TBA | TBA |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/tungsten_shovel.png) <br>Tungsten Shovel</br> | TBA | TBA | TBA |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/reefclaw_hamaxe.png) <br>Reefclaw Hamaxe</br> | TBA | TBA | TBA |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/snowsifter_hoe.png) <br>Snowsifter Hoe</br> | TBA | TBA | TBA |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/tideclam_shovel.png) <br>Tideclam Shovel</br> | TBA | TBA | TBA |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/wulfrum_drill.png) <br>Wulfrum Drill</br> | TBA | TBA | TBA |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/fossil_pickaxe.png) <br>Fossil Pickaxe</br> |3 Attack Damage <br> 1.2 Attack Speed | N/A | Crafting |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/platinum_pickaxe.png) <br>Platinum Pickaxe</br> | 5 Attack Damage <br> 1.2 Attack Speed | N/A | Crafting |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/platinum_shovel.png) <br>Platinum Shovel</br> | 5.5 Attack Damage <br> 1 Attack Speed | N/A | Crafting |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/platinum_axe.png) <br>Platinum Axe</br> | 9 Attack Damage <br> 1 Attack Speed | N/A | TBA |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/platinum_hoe.png) <br>Platinum Hoe</br> | 1.5 Attack Damage <br> 3 Attack Speed | N/A | Crafting |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/reaver_shark.png) <br>Reaver Shark</br> | 4 Attack Damage <br> 1.2 Attack Speed | N/A | Crafting |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/sawtooth_shark.png) <br>Sawtooth Shark</br> | 3 Attack Damage <br> 3.5 Attack Speed | N/A | Crafting |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/rockfish.png) <br>Rockfish</br> | 5.5 Attack Damage <br> 1.3 Attack Speed | N/A | TBA |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/tungsten_axe.png) <br>Tungsten Axe</br> | 9.5 Attack Damage <br> 0.75 Attack Speed | N/A | Crafting |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/tungsten_hoe.png) <br>Tungsten Hoe</br> | 1.5 Attack Damage <br> 0.75 Attack Speed | N/A | Crafting |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/tungsten_pickaxe.png) <br>Tungsten Pickaxe</br> | 4 Attack Damage <br> 1.04 Attack Speed | N/A | Crafting |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/tungsten_shovel.png) <br>Tungsten Shovel</br> | 4.5 Attack Damage <br> 0.75 Attack Speed | N/A | Crafting |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/reefclaw_hamaxe.png) <br>Reefclaw Hamaxe</br> | 10 Attack Damage <br> 0.9 Attack Speed | N/A | Crafting |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/snowsifter_hoe.png) <br>Snowsifter Hoe</br> | 1 Attack Damage <br> 4 Attack Speed | N/A | Crafting |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/greatbay_pickaxe.png) <br>Greatbay Pickaxe</br> | 3.5 Attack Damage <br> 1 Attack Speed | N/A | Crafting |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/tideclam_shovel.png) <br>Tideclam Shovel</br> | 3 Attack Damage <br> 1.2 Attack Speed | N/A | Crafting |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/wulfrum_drill.png) <br>Wulfrum Drill</br> | 3 Attack Damage <br> 1.2 Attack Speed | N/A | Crafting |
 
 </details>
 
@@ -317,18 +320,18 @@ Potions are items that grant you useful effects for a period of time.
 
 | Item | Effect | Source | Stackable |
 | :-: | :-: | :-: | :-: |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/potion/ceaseless_hunger_potion.png) <br>Ceaseless Hunger Potion</br> | TBA | TBA | 16 |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/potion/crate_potion.png) <br>Crate Potion</br> | TBA | TBA | 16 |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/potion/endurance_potion.png) <br>Endurance Potion</br> | TBA | TBA | 16 |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/potion/fishing_potion.png) <br>Fishing Potion</br> | TBA | TBA | 16 |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/potion/lifeforce_potion.png) <br>Lifeforce Potion</br> | TBA | TBA | 16 |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/potion/magic_power_potion.png) <br>Magic Power Potion</br> | TBA | TBA | 16 |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/potion/recall_potion.png) <br>Recall Potion</br> | TBA | TBA | 16 |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/potion/return_potion.png) <br>Return Potion</br> | TBA | TBA | 16 |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/potion/sonar_potion.png) <br>Sonar Potion</br> | TBA | TBA | 16 |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/potion/summoning_potion.png) <br>Summoning Potion</br> | TBA | TBA | 16 |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/potion/teleportation_potion.png) <br>Teleportation Potion</br> | TBA | TBA | 16 |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/potion/wrath_potion.png) <br>Wrath Potion</br> | TBA | TBA | 16 |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/potion/ceaseless_hunger_potion.png) <br>Ceaseless Hunger Potion</br> | Ceaseless Hunger (00:10) | N/A| 16 |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/potion/crate_potion.png) <br>Crate Potion</br> | Crate (04:00) | Crafting | 16 |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/potion/endurance_potion.png) <br>Endurance Potion</br> | Resistance (04:00) | Crafting and Underground Cabins | 16 |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/potion/fishing_potion.png) <br>Fishing Potion</br> | Fishing (08:00) | Crafting | 16 |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/potion/lifeforce_potion.png) <br>Lifeforce Potion</br> | Health Boost (08:00)) | Crafting and Underground Cabins | 16 |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/potion/magic_power_potion.png) <br>Magic Power Potion</br> | Magic Power (04:00) | Crafting | 16 |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/potion/recall_potion.png) <br>Recall Potion</br> | Teleports you to your spawnpoint | Crafting and Underground Cabins | 16 |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/potion/return_potion.png) <br>Return Potion</br> | Teleports you to your spawnpoint & generates a portal to return back | Crafting and Underground Cabins | 16 |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/potion/sonar_potion.png) <br>Sonar Potion</br> | TBA | Crafting | 16 |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/potion/summoning_potion.png) <br>Summoning Potion</br> | Summoning (04:00) | Crafting | 16 |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/potion/teleportation_potion.png) <br>Teleportation Potion</br> | Teleports you up to 500 blocks away | Crafting and Underground Cabins | 16 |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/potion/wrath_potion.png) <br>Wrath Potion</br> | Wrath (04:00) | Crafting | 16 |
 
 </details>
 
