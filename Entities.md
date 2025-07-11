@@ -4,14 +4,14 @@
 <details closed>
 <summary> [List] </summary>
 
-<tbody>
-<tr><th> Antlion </th></tr>
-<tr><td> ![Antlion](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/models/mobs/antlion.png) </td></tr>
-<tr><td> ❤️: TBA </td></tr>
-<tr><td> ⚔️: TBA </td></tr>
-<tr><td> 🛡️: TBA </td></tr>
-<tr><td> Size: TBA </td></tr>
-</tbody>
+
+| Antlion |
+| :-: |
+| ![Antlion](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/models/mobs/antlion.png)|
+| ❤️: TBA |
+| ⚔️: TBA |
+| 🛡️: TBA |
+| Size: TBA|
 
 | Antlion Larva |
 | :-: |
