@@ -4,22 +4,38 @@
 <details closed>
 <summary> [List] </summary>
 
+<table><thead><tr> <th>Antlion</th>
+</tr></thead><tbody> <tr><td rowspan=1> 
+	<img alt=Antlion src="https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/models/mobs/antlion.png", height="200">
+</td><td rowspan=4>
+	<h3>Spawning</h3>
+	Replacing spiders in Desert & Underground Desert
+	<h3>Behavior</h3>
+	Charges the player about every 5 seconds. Runs when damaged.
+</td></tr><tr>
+<td>❤️: 20 </td></tr><tr><td>⚔️: 4 </td></tr><tr><td>🛡️: 0 </td>
+</tr><tr><td colspan=2>
+		<h3>Loot</h3>
+		<img src="https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/material/antlion_mandible.png"> Antlion Mandible 0-1
+</td></tr></tbody></table>
 
-| Antlion |
-| :-: |
-| ![Antlion](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/models/mobs/antlion.png)|
-| ❤️: TBA |
-| ⚔️: TBA |
-| 🛡️: TBA |
-| Size: TBA|
+<br></br>
 
-| Antlion Larva |
-| :-: |
-| ![Antlion Larva](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/models/mobs/antlion_larva.png)|
-| ❤️: TBA |
-| ⚔️: TBA |
-| 🛡️: TBA |
-| Size: TBA|
+<table><thead><tr> <th>Antlion Larva</th>
+</tr></thead><tbody> <tr><td rowspan=1> 
+	<img alt="Antlion Larva" src="https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/models/mobs/antlion_larva.png", height="200">
+</td><td rowspan=4>
+	<h3>Spawning</h3>
+	When breaking antlion eggs.
+	<h3>Behavior</h3>
+	Chases player
+</td></tr><tr>
+<td>❤️: 5 </td></tr><tr><td>⚔️: 1.5 </td></tr><tr><td>🛡️: 0 </td>
+</tr><tr><td colspan=2>
+		<h3>Loot</h3>
+		N/A
+</td></tr></tbody></table>
+
 
 </details>
 <br>
