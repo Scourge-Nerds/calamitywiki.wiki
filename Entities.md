@@ -1,8 +1,39 @@
 *This article is currently a stub, more will be added over a period of time*
 
-# Villagers
+# Hostile mobs
+<details closed>
+<summary> [List] </summary>
 
+<tbody>
+<tr><th> Antlion </th></tr>
+<tr><td> ![Antlion](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/models/mobs/antlion.png) </td></tr>
+<tr><td> ❤️: TBA </td></tr>
+<tr><td> ⚔️: TBA </td></tr>
+<tr><td> 🛡️: TBA </td></tr>
+<tr><td> Size: TBA </td></tr>
+</tbody>
+
+| Antlion Larva |
+| :-: |
+| ![Antlion Larva](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/models/mobs/antlion_larva.png)|
+| ❤️: TBA |
+| ⚔️: TBA |
+| 🛡️: TBA |
+| Size: TBA|
+
+</details>
+<br>
+
+
+# Passive mobs
+
+
+
+## Villagers
 The Datapack currently add 5 new villager professions based on Terraria NPCs. They have a 15% chance to replace any naturally spawning villager or can be created using a Villager Certificate obtained from a Wandering Trader. 
+<details closed>
+<summary> [List] </summary>
+
 
 ### Tinkerer
 
@@ -31,6 +62,8 @@ The Datapack currently add 5 new villager professions based on Terraria NPCs. Th
 | Grindstone | |
 | Ender Chest | |
 | Gold Dust | |
+
+</details>
 
 <br></br>
 <br></br>
