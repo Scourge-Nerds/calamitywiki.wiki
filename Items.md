@@ -112,7 +112,7 @@ Materials can be used to craft various items in [crafting stations](https://gith
 | ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/material/essence_of_havoc.png) <br>Essence Of Havoc</br> | N/A | 64 |
 | ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/material/essence_of_sunlight.png) <br>Essence Of Sunlight</br> | N/A | 64 |
 | ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/material/gold_dust.png) <br>Gold Dust</br> | [Merchant](https://github.com/Scourge-Nerds/calamitywiki/wiki/Entities#merchant) | 64 |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/material/illegal_gun_parts.png) <br>Illegal Gun Parts</br> | Arms Dealer | 64 |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/material/illegal_gun_parts.png) <br>Illegal Gun Parts</br> | Arms Dealer at night | 64 |
 | ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/material/lens.png) <br>Lens</br> | Demon Eyes | 64 |
 | ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/material/lonsdaleite.png) <br>Lonsdaleite</br> | Piggy Bank | 64 |
 | ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/material/navystone_pebbles.png) <br>Navystone Pebbles</br> | Sunken Sea enemies | 64 |
@@ -157,9 +157,9 @@ This is a list of pickaxes, axes, shovels, and hoes.
 | ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/platinum_shovel.png) <br>Platinum Shovel</br> | 5.5 Attack Damage <br> 1 Attack Speed | N/A | Crafting |
 | ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/platinum_axe.png) <br>Platinum Axe</br> | 9 Attack Damage <br> 1 Attack Speed | N/A | TBA |
 | ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/platinum_hoe.png) <br>Platinum Hoe</br> | 1.5 Attack Damage <br> 3 Attack Speed | N/A | Crafting |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/reaver_shark.png) <br>Reaver Shark</br> | 4 Attack Damage <br> 1.2 Attack Speed | N/A | Crafting |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/sawtooth_shark.png) <br>Sawtooth Shark</br> | 3 Attack Damage <br> 3.5 Attack Speed | N/A | Crafting |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/rockfish.png) <br>Rockfish</br> | 5.5 Attack Damage <br> 1.3 Attack Speed | N/A | TBA |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/fish/reaver_shark.png) <br>Reaver Shark</br> | 4 Attack Damage <br> 1.2 Attack Speed | N/A | Crafting |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/fish/sawtooth_shark.png) <br>Sawtooth Shark</br> | 3 Attack Damage <br> 3.5 Attack Speed | N/A | Crafting |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/fish/rockfish.png) <br>Rockfish</br> | 5.5 Attack Damage <br> 1.3 Attack Speed | N/A | TBA |
 | ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/tungsten_axe.png) <br>Tungsten Axe</br> | 9.5 Attack Damage <br> 0.75 Attack Speed | N/A | Crafting |
 | ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/tungsten_hoe.png) <br>Tungsten Hoe</br> | 1.5 Attack Damage <br> 0.75 Attack Speed | N/A | Crafting |
 | ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/tungsten_pickaxe.png) <br>Tungsten Pickaxe</br> | 4 Attack Damage <br> 1.04 Attack Speed | N/A | Crafting |
@@ -328,7 +328,7 @@ Potions are items that grant you useful effects for a period of time.
 | ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/potion/magic_power_potion.png) <br>Magic Power Potion</br> | Magic Power (04:00) | Crafting | 16 |
 | ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/potion/recall_potion.png) <br>Recall Potion</br> | Teleports you to your spawnpoint | Crafting and Underground Cabins | 16 |
 | ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/potion/return_potion.png) <br>Return Potion</br> | Teleports you to your spawnpoint & generates a portal to return back | Crafting and Underground Cabins | 16 |
-| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/potion/sonar_potion.png) <br>Sonar Potion</br> | TBA | Crafting | 16 |
+| ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/potion/sonar_potion.png) <br>Sonar Potion</br> | Sonar (08:00) | Crafting | 16 |
 | ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/potion/summoning_potion.png) <br>Summoning Potion</br> | Summoning (04:00) | Crafting | 16 |
 | ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/potion/teleportation_potion.png) <br>Teleportation Potion</br> | Teleports you up to 500 blocks away | Crafting and Underground Cabins | 16 |
 | ![Sprite](https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/potion/wrath_potion.png) <br>Wrath Potion</br> | Wrath (04:00) | Crafting | 16 |
