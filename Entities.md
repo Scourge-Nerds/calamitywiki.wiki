@@ -43,14 +43,14 @@
 	<img alt="Antlion Swarmer" src="https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/models/mobs/antlion_swarmer.png", height="100">
 </td><td rowspan=4>
 	<p><b>Spawning</b></p>
-	TBA
+	Replacing spiders in Underground Deserts
 	<p><b>Behavior</b></p>
-	TBA
+	Waits for a player to approach, then it chases the player in the air.
 </td></tr><tr>
-<td>❤️: TBA </td></tr><tr><td>⚔️: TBA </td></tr><tr><td>🛡️: TBA </td>
+<td>❤️: 15 </td></tr><tr><td>⚔️: 3 </td></tr><tr><td>🛡️: 0 </td>
 </tr><tr><td colspan=2>
 		<p><b>Loot</b></p>
-		TBA
+		<img src="https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/material/antlion_mandible.png"> Antlion Mandible 0-1
 </td></tr></tbody></table>
 
 <br></br>
@@ -60,14 +60,15 @@
 	<img alt="Blood Zombie" src="https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/models/mobs/blood_zombie.png", height="100">
 </td><td rowspan=4>
 	<p><b>Spawning</b></p>
-	TBA
+	Occasionally replaces Zombies in a Blood Moon
 	<p><b>Behavior</b></p>
-	TBA
+	Chases the player
 </td></tr><tr>
-<td>❤️: TBA </td></tr><tr><td>⚔️: TBA </td></tr><tr><td>🛡️: TBA </td>
+<td>❤️: 25 </td></tr><tr><td>⚔️: 5 </td></tr><tr><td>🛡️: 0 </td>
 </tr><tr><td colspan=2>
 		<p><b>Loot</b></p>
-		TBA
+				<img src="https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/other/maggot.png"> Blood Orb 0-1 <br>
+		<img src="https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/material/blood_orb.png"> Blood Orb (25%)
 </td></tr></tbody></table>
 
 <br></br>
@@ -77,14 +78,14 @@
 	<img alt="Box Jellyfish" src="https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/models/mobs/box_jellyfish.png", height="100">
 </td><td rowspan=4>
 	<p><b>Spawning</b></p>
-	TBA
+	Spawns in Oceans
 	<p><b>Behavior</b></p>
-	TBA
+	Slowly chases the player
 </td></tr><tr>
-<td>❤️: TBA </td></tr><tr><td>⚔️: TBA </td></tr><tr><td>🛡️: TBA </td>
+<td>❤️: 25 </td></tr><tr><td>⚔️: 5 </td></tr><tr><td>🛡️: 0 </td>
 </tr><tr><td colspan=2>
 		<p><b>Loot</b></p>
-		TBA
+		<img src="https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/jellyfish_necklace.png"> Jellyfish Necklace (4%)
 </td></tr></tbody></table>
 
 <br></br>
@@ -94,48 +95,32 @@
 	<img alt="Clam" src="https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/models/mobs/clam.png", height="100">
 </td><td rowspan=4>
 	<p><b>Spawning</b></p>
-	TBA
+	Spawns when Giant Clam is damaged
 	<p><b>Behavior</b></p>
-	TBA
+	Hops towards the player
 </td></tr><tr>
-<td>❤️: TBA </td></tr><tr><td>⚔️: TBA </td></tr><tr><td>🛡️: TBA </td>
+<td>❤️: 15 </td></tr><tr><td>⚔️: 3 </td></tr><tr><td>🛡️: 0 </td>
 </tr><tr><td colspan=2>
 		<p><b>Loot</b></p>
-		TBA
-</td></tr></tbody></table>
-
-<br></br>
-
-<table><thead><tr> <th colspan=2><h3>Antlion Swarmer</h3></th>
-</tr></thead><tbody> <tr><td rowspan=1> 
-	<img alt="Antlion Swarmer" src="https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/models/mobs/cnidrion.png", height="100">
-</td><td rowspan=4>
-	<p><b>Spawning</b></p>
-	TBA
-	<p><b>Behavior</b></p>
-	TBA
-</td></tr><tr>
-<td>❤️: TBA </td></tr><tr><td>⚔️: TBA </td></tr><tr><td>🛡️: TBA </td>
-</tr><tr><td colspan=2>
-		<p><b>Loot</b></p>
-		TBA
+		<img src="https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/materials/navystone_pebbles.png"> Navystone Pebbles 0-2
 </td></tr></tbody></table>
 
 <br></br>
 
 <table><thead><tr> <th colspan=2><h3>Cnidrion</h3></th>
 </tr></thead><tbody> <tr><td rowspan=1> 
-	<img alt="Cnidrion" src="https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/models/mobs/antlion_swarmer.png", height="100">
+	<img alt="Cnidrion" src="https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/models/mobs/cnidrion.png", height="100">
 </td><td rowspan=4>
 	<p><b>Spawning</b></p>
-	TBA
+	5% to spawn with an undead mob in the desert when on the surface
 	<p><b>Behavior</b></p>
-	TBA
+	Chases the player and occasionally spits jets of water
 </td></tr><tr>
-<td>❤️: TBA </td></tr><tr><td>⚔️: TBA </td></tr><tr><td>🛡️: TBA </td>
+<td>❤️: 50 </td></tr><tr><td>⚔️: 4 </td></tr><tr><td>🛡️: TBA </td>
 </tr><tr><td colspan=2>
 		<p><b>Loot</b></p>
-		TBA
+		<img src="https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/materials/sturdy_fossil.png"> Sturdy Fossil 1-3 <br>
+		<img src="https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/amidias_spark.png"> Amidias Spark (25%))
 </td></tr></tbody></table>
 
 <br></br>
@@ -147,12 +132,12 @@
 	<p><b>Spawning</b></p>
 	From Devourer of Gods
 	<p><b>Behavior</b></p>
-	TBA
+	Chases the player
 </td></tr><tr>
-<td>❤️: TBA </td></tr><tr><td>⚔️: TBA </td></tr><tr><td>🛡️: TBA </td>
+<td>❤️: 100 </td></tr><tr><td>⚔️: 70 (head)<br> 50 (body) </td></tr><tr><td>🛡️: TBA </td>
 </tr><tr><td colspan=2>
 		<p><b>Loot</b></p>
-		TBA
+		N/A
 </td></tr></tbody></table>
 
 <br></br>
@@ -162,14 +147,15 @@
 	<img alt="Crab" src="https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/models/mobs/crab.png", height="100">
 </td><td rowspan=4>
 	<p><b>Spawning</b></p>
-	TBA
+	Spawns with Turtles on beaches
 	<p><b>Behavior</b></p>
-	TBA
+	Wanders around
 </td></tr><tr>
-<td>❤️: TBA </td></tr><tr><td>⚔️: TBA </td></tr><tr><td>🛡️: TBA </td>
+<td>❤️: 10 </td></tr><tr><td>⚔️: 0 </td></tr><tr><td>🛡️: 0 </td>
 </tr><tr><td colspan=2>
 		<p><b>Loot</b></p>
-		TBA
+		<img src="https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/food/raw_crab.png"> Raw Crab 1-2 <br>
+		<img src="https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/crab_claw.png"> Crab Claw (15%)
 </td></tr></tbody></table>
 
 
@@ -183,14 +169,16 @@
 	<img alt="Demon Eye Black" src="https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/models/mobs/demon_eye_4.png", height="100">			
 </td><td rowspan=4>
 	<p><b>Spawning</b></p>
-	TBA
+	Spawns at night. Black demon eyes have a 10% chance of spawning, or 20% in a snowy biome.
 	<p><b>Behavior</b></p>
-	TBA
+	When not targetting anyone, it will fly in a circular pattern.
+	Upon finding a target, it will chase them for up to 10 seconds, when it will then loose interest if it hasen't been attacked.
 </td></tr><tr>
-<td>❤️: TBA </td></tr><tr><td>⚔️: TBA </td></tr><tr><td>🛡️: TBA </td>
+<td>❤️: 20 </td></tr><tr><td>⚔️: 2 </td></tr><tr><td>🛡️: 0 </td>
 </tr><tr><td colspan=2>
 		<p><b>Loot</b></p>
-		TBA
+		<img src="https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/materials/lens.png"> Lens 0-1
+		<img src="https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/materials/black_lens.png"> Black Lens 0-1 (from black demon eye)
 </td></tr></tbody></table>
 
 <br></br>
@@ -202,12 +190,12 @@
 	<p><b>Spawning</b></p>
 	From Desert Scourge
 	<p><b>Behavior</b></p>
-	TBA
+	Burrows underground to chase the player
 </td></tr><tr>
-<td>❤️: TBA </td></tr><tr><td>⚔️: TBA </td></tr><tr><td>🛡️: TBA </td>
+<td>❤️: 50 </td></tr><tr><td>⚔️: 4 (head) <br> 2 (body) </td></tr><tr><td>🛡️: TBA </td>
 </tr><tr><td colspan=2>
 		<p><b>Loot</b></p>
-		TBA
+		N/A
 </td></tr></tbody></table>
 
 <br></br>
@@ -217,14 +205,14 @@
 	<img alt="Drippler" src="https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/models/mobs/drippler.png", height="100">
 </td><td rowspan=4>
 	<p><b>Spawning</b></p>
-	TBA
+	Spawns during Blood Moons
 	<p><b>Behavior</b></p>
-	TBA
+	Hovers towards the player
 </td></tr><tr>
-<td>❤️: TBA </td></tr><tr><td>⚔️: TBA </td></tr><tr><td>🛡️: TBA </td>
+<td>❤️: 22 </td></tr><tr><td>⚔️: 3 </td></tr><tr><td>🛡️: 0 </td>
 </tr><tr><td colspan=2>
 		<p><b>Loot</b></p>
-		TBA
+		<img src="https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/materials/blood_orb.png"> Blood Orb 0-1
 </td></tr></tbody></table>
 
 <br></br>
@@ -234,14 +222,14 @@
 	<img alt="Eutrophic Ray" src="https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/models/mobs/eutrophic_ray.png", height="100">
 </td><td rowspan=4>
 	<p><b>Spawning</b></p>
-	TBA
+	Spawns in the Sunken Sea
 	<p><b>Behavior</b></p>
-	TBA
+	Swims underwater, chases the player when hit
 </td></tr><tr>
-<td>❤️: TBA </td></tr><tr><td>⚔️: TBA </td></tr><tr><td>🛡️: TBA </td>
+<td>❤️: 21 </td></tr><tr><td>⚔️: 5 </td></tr><tr><td>🛡️: 0 </td>
 </tr><tr><td colspan=2>
 		<p><b>Loot</b></p>
-		TBA
+		<img src="https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/materials/navystone_pebbles.png"> Navystone Pebbles 1-3
 </td></tr></tbody></table>
 
 <br></br>
@@ -251,14 +239,14 @@
 	<img alt="Ghost Bell" src="https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/models/mobs/ghost_bell.png", height="100">
 </td><td rowspan=4>
 	<p><b>Spawning</b></p>
-	TBA
+	Spawns in the Sunken Sea
 	<p><b>Behavior</b></p>
-	TBA
+	Floats around in the water, does not attack.
 </td></tr><tr>
-<td>❤️: TBA </td></tr><tr><td>⚔️: TBA </td></tr><tr><td>🛡️: TBA </td>
+<td>❤️: 15 </td></tr><tr><td>⚔️: 0 </td></tr><tr><td>🛡️: 0 </td>
 </tr><tr><td colspan=2>
 		<p><b>Loot</b></p>
-		TBA
+		<img src="https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/materials/prism_shards.png"> Prism Shard 0-3
 </td></tr></tbody></table>
 
 <br></br>
@@ -268,14 +256,18 @@
 	<img alt="Giant Clam" src="https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/models/mobs/giant_clam.png", height="100">
 </td><td rowspan=4>
 	<p><b>Spawning</b></p>
-	TBA
+	Spawns rarely in the Sunken Sea
 	<p><b>Behavior</b></p>
-	TBA
+	Stays closed when not attacked.
+	When prevoked, it will open and start attacking by flying above the player and falling down ontop of them.
 </td></tr><tr>
-<td>❤️: TBA </td></tr><tr><td>⚔️: TBA </td></tr><tr><td>🛡️: TBA </td>
+<td>❤️: 100 </td></tr><tr><td>⚔️: 5 </td></tr><tr><td>🛡️: 3 </td>
 </tr><tr><td colspan=2>
 		<p><b>Loot</b></p>
-		TBA
+		<img src="https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/materials/navystone_pebbles.png"> Navystone Pebbles 10-26 <br>
+		<img src="https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/materials/prism_shards.png"> Prism Shard 10-26 <br>
+		<img src="https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/giant_pearl.png"> Giant Pearl (0.3333%) <br>
+		<img src="https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/amidias_pendant.png"> Amidias' Pendant (0.3333%) <br>
 </td></tr></tbody></table>
 
 <br></br>
