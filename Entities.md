@@ -67,7 +67,7 @@
 <td>❤️: 25 </td></tr><tr><td>⚔️: 5 </td></tr><tr><td>🛡️: 0 </td>
 </tr><tr><td colspan=2>
 		<p><b>Loot</b></p>
-				<img src="https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/other/maggot.png"> Blood Orb 0-1 <br>
+				<img src="https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/other/maggot.png"> Maggot 0-1 <br>
 		<img src="https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/material/blood_orb.png"> Blood Orb (25%)
 </td></tr></tbody></table>
 
@@ -102,7 +102,7 @@
 <td>❤️: 15 </td></tr><tr><td>⚔️: 3 </td></tr><tr><td>🛡️: 0 </td>
 </tr><tr><td colspan=2>
 		<p><b>Loot</b></p>
-		<img src="https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/materials/navystone_pebbles.png"> Navystone Pebbles 0-2
+		<img src="https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/material/navystone_pebbles.png"> Navystone Pebbles 0-2
 </td></tr></tbody></table>
 
 <br></br>
@@ -119,7 +119,7 @@
 <td>❤️: 50 </td></tr><tr><td>⚔️: 4 </td></tr><tr><td>🛡️: TBA </td>
 </tr><tr><td colspan=2>
 		<p><b>Loot</b></p>
-		<img src="https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/materials/sturdy_fossil.png"> Sturdy Fossil 1-3 <br>
+		<img src="https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/material/sturdy_fossil.png"> Sturdy Fossil 1-3 <br>
 		<img src="https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/amidias_spark.png"> Amidias Spark (25%))
 </td></tr></tbody></table>
 
@@ -177,8 +177,8 @@
 <td>❤️: 20 </td></tr><tr><td>⚔️: 2 </td></tr><tr><td>🛡️: 0 </td>
 </tr><tr><td colspan=2>
 		<p><b>Loot</b></p>
-		<img src="https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/materials/lens.png"> Lens 0-1
-		<img src="https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/materials/black_lens.png"> Black Lens 0-1 (from black demon eye)
+		<img src="https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/material/lens.png"> Lens 0-1
+		<img src="https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/material/black_lens.png"> Black Lens 0-1 (from black demon eye)
 </td></tr></tbody></table>
 
 <br></br>
@@ -212,7 +212,7 @@
 <td>❤️: 22 </td></tr><tr><td>⚔️: 3 </td></tr><tr><td>🛡️: 0 </td>
 </tr><tr><td colspan=2>
 		<p><b>Loot</b></p>
-		<img src="https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/materials/blood_orb.png"> Blood Orb 0-1
+		<img src="https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/material/blood_orb.png"> Blood Orb 0-1
 </td></tr></tbody></table>
 
 <br></br>
@@ -229,7 +229,7 @@
 <td>❤️: 21 </td></tr><tr><td>⚔️: 5 </td></tr><tr><td>🛡️: 0 </td>
 </tr><tr><td colspan=2>
 		<p><b>Loot</b></p>
-		<img src="https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/materials/navystone_pebbles.png"> Navystone Pebbles 1-3
+		<img src="https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/material/navystone_pebbles.png"> Navystone Pebbles 1-3
 </td></tr></tbody></table>
 
 <br></br>
@@ -246,7 +246,7 @@
 <td>❤️: 15 </td></tr><tr><td>⚔️: 0 </td></tr><tr><td>🛡️: 0 </td>
 </tr><tr><td colspan=2>
 		<p><b>Loot</b></p>
-		<img src="https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/materials/prism_shards.png"> Prism Shard 0-3
+		<img src="https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/material/prism_shards.png"> Prism Shard 0-3
 </td></tr></tbody></table>
 
 <br></br>
@@ -264,8 +264,8 @@
 <td>❤️: 100 </td></tr><tr><td>⚔️: 5 </td></tr><tr><td>🛡️: 3 </td>
 </tr><tr><td colspan=2>
 		<p><b>Loot</b></p>
-		<img src="https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/materials/navystone_pebbles.png"> Navystone Pebbles 10-26 <br>
-		<img src="https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/materials/prism_shards.png"> Prism Shard 10-26 <br>
+		<img src="https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/material/navystone_pebbles.png"> Navystone Pebbles 10-26 <br>
+		<img src="https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/material/prism_shards.png"> Prism Shard 10-26 <br>
 		<img src="https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/giant_pearl.png"> Giant Pearl (0.3333%) <br>
 		<img src="https://github.com/Scourge-Nerds/calamitywiki/blob/main/assets/item/amidias_pendant.png"> Amidias' Pendant (0.3333%) <br>
 </td></tr></tbody></table>
