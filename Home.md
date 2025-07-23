@@ -61,7 +61,7 @@ Check out the [FAQ](https://github.com/Scourge-Nerds/calamitywiki/wiki/FAQ)
 A full list of updates can be found [here](https://github.com/Scourge-Nerds/calamitywiki/wiki/Update-History)
 
 <br></br>
-### Developemt Team
+### Development Team
 
 | Name | Role | Code Credits | Texture Credits | Links |
 | :-: | :- | :- | :- | :-: |
@@ -70,6 +70,14 @@ A full list of updates can be found [here](https://github.com/Scourge-Nerds/cala
 | ![](https://i.imgur.com/RiVblXx.png "RogerSwift")<br>[RogerSwift](https://www.planetminecraft.com/data-pack/calamity-mod-astral-infection-recreated-in-minecraft/)</br> | `Artist`, `Coder` | Bosses, Crafting, Events, Honey & Lava Fishing, Items, Mobs | Bosses, Items, Mobs | [![](https://i.imgur.com/aQzAX2a.png "Roger_Swifer_Cleaner")](https://modrinth.com/user/Roger_Swifer_Cleaner) [![](https://i.imgur.com/Jgv1K4m.png "Roger Swiffer_Cleaner")](https://www.planetminecraft.com/member/roger_swifer_cleaner/) [![](https://i.imgur.com/alZ9jDe.png "Roger Swifer_Cleaner")](https://www.youtube.com/channel/UC_GtYrUBxs7VBPG8xJXb0MQ) |
 | ![](https://i.imgur.com/kGNokI6.png "Shureee")<br>[shureee](https://modrinth.com/user/Shureee)</br> | `Artist`, `Coder` | `n/a` | Accessory Models, Items | [![](https://i.imgur.com/aQzAX2a.png "Shureee")](https://modrinth.com/user/Shureee) [![](https://i.imgur.com/Jgv1K4m.png "Shureee")](https://www.planetminecraft.com/member/shureee/) [![](https://i.imgur.com/alZ9jDe.png "Shureee")](https://www.youtube.com/channel/UCYG5lpnfrs5qif3Qx_yBnVg) |
 | ![](https://i.imgur.com/AdPCz5G.png "Skart2007")<br>[Skart2007](https://www.planetminecraft.com/member/skart2000/)</br> | `Artist` | `n/a` | Bosses, Crafters, Mobs, Lavaproof Fishing Bobber, Villagers | [![](https://i.imgur.com/aQzAX2a.png "Skart2000")](https://modrinth.com/user/Skart2000) [![](https://i.imgur.com/Jgv1K4m.png "Skart2000")](https://www.planetminecraft.com/member/skart2000/) [![](https://i.imgur.com/SFgQZ0d.png "@Skart2000")](https://x.com/Skart2000) |
+
+<br></br>
+
+### Other Contributers
+
+| Name | Credits | Links |
+| :-: | :- | :-: |
+| Hecco</br> | Artist for crab related items (Raw Crab, Cooked Crab, Crab Stew, Crab Claw) | https://linktr.ee/thehecco |
 
 <br></br>
 <br></br>
